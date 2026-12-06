@@ -1,0 +1,2535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <style>
+  @font-face {
+  font-family: octicons-link;
+  src: url(data:font/woff;charset=utf-8;base64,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) format('woff');
+}
+
+.markdown-body .octicon {
+  display: inline-block;
+  fill: currentColor;
+  vertical-align: text-bottom;
+}
+
+.markdown-body .anchor {
+  float: left;
+  line-height: 1;
+  margin-left: -20px;
+  padding-right: 4px;
+}
+
+.markdown-body .anchor:focus {
+  outline: none;
+}
+
+.markdown-body h1 .octicon-link,
+.markdown-body h2 .octicon-link,
+.markdown-body h3 .octicon-link,
+.markdown-body h4 .octicon-link,
+.markdown-body h5 .octicon-link,
+.markdown-body h6 .octicon-link {
+  color: #1b1f23;
+  vertical-align: middle;
+  visibility: hidden;
+}
+
+.markdown-body h1:hover .anchor,
+.markdown-body h2:hover .anchor,
+.markdown-body h3:hover .anchor,
+.markdown-body h4:hover .anchor,
+.markdown-body h5:hover .anchor,
+.markdown-body h6:hover .anchor {
+  text-decoration: none;
+}
+
+.markdown-body h1:hover .anchor .octicon-link,
+.markdown-body h2:hover .anchor .octicon-link,
+.markdown-body h3:hover .anchor .octicon-link,
+.markdown-body h4:hover .anchor .octicon-link,
+.markdown-body h5:hover .anchor .octicon-link,
+.markdown-body h6:hover .anchor .octicon-link {
+  visibility: visible;
+}
+
+.markdown-body {
+  -ms-text-size-adjust: 100%;
+  -webkit-text-size-adjust: 100%;
+  color: #24292e;
+  line-height: 1.5;
+  font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol;
+  font-size: 16px;
+  line-height: 1.5;
+  word-wrap: break-word;
+}
+
+.markdown-body .pl-c {
+  color: #6a737d;
+}
+
+.markdown-body .pl-c1,
+.markdown-body .pl-s .pl-v {
+  color: #005cc5;
+}
+
+.markdown-body .pl-e,
+.markdown-body .pl-en {
+  color: #6f42c1;
+}
+
+.markdown-body .pl-s .pl-s1,
+.markdown-body .pl-smi {
+  color: #24292e;
+}
+
+.markdown-body .pl-ent {
+  color: #22863a;
+}
+
+.markdown-body .pl-k {
+  color: #d73a49;
+}
+
+.markdown-body .pl-pds,
+.markdown-body .pl-s,
+.markdown-body .pl-s .pl-pse .pl-s1,
+.markdown-body .pl-sr,
+.markdown-body .pl-sr .pl-cce,
+.markdown-body .pl-sr .pl-sra,
+.markdown-body .pl-sr .pl-sre {
+  color: #032f62;
+}
+
+.markdown-body .pl-smw,
+.markdown-body .pl-v {
+  color: #e36209;
+}
+
+.markdown-body .pl-bu {
+  color: #b31d28;
+}
+
+.markdown-body .pl-ii {
+  background-color: #b31d28;
+  color: #fafbfc;
+}
+
+.markdown-body .pl-c2 {
+  background-color: #d73a49;
+  color: #fafbfc;
+}
+
+.markdown-body .pl-c2:before {
+  content: "^M";
+}
+
+.markdown-body .pl-sr .pl-cce {
+  color: #22863a;
+  font-weight: 700;
+}
+
+.markdown-body .pl-ml {
+  color: #735c0f;
+}
+
+.markdown-body .pl-mh,
+.markdown-body .pl-mh .pl-en,
+.markdown-body .pl-ms {
+  color: #005cc5;
+  font-weight: 700;
+}
+
+.markdown-body .pl-mi {
+  color: #24292e;
+  font-style: italic;
+}
+
+.markdown-body .pl-mb {
+  color: #24292e;
+  font-weight: 700;
+}
+
+.markdown-body .pl-md {
+  background-color: #ffeef0;
+  color: #b31d28;
+}
+
+.markdown-body .pl-mi1 {
+  background-color: #f0fff4;
+  color: #22863a;
+}
+
+.markdown-body .pl-mc {
+  background-color: #ffebda;
+  color: #e36209;
+}
+
+.markdown-body .pl-mi2 {
+  background-color: #005cc5;
+  color: #f6f8fa;
+}
+
+.markdown-body .pl-mdr {
+  color: #6f42c1;
+  font-weight: 700;
+}
+
+.markdown-body .pl-ba {
+  color: #586069;
+}
+
+.markdown-body .pl-sg {
+  color: #959da5;
+}
+
+.markdown-body .pl-corl {
+  color: #032f62;
+  text-decoration: underline;
+}
+
+.markdown-body details {
+  display: block;
+}
+
+.markdown-body summary {
+  display: list-item;
+}
+
+.markdown-body a {
+  background-color: transparent;
+}
+
+.markdown-body a:active,
+.markdown-body a:hover {
+  outline-width: 0;
+}
+
+.markdown-body strong {
+  font-weight: inherit;
+  font-weight: bolder;
+}
+
+.markdown-body h1 {
+  font-size: 2em;
+  margin: .67em 0;
+}
+
+.markdown-body img {
+  border-style: none;
+}
+
+.markdown-body code,
+.markdown-body kbd,
+.markdown-body pre {
+  font-family: monospace,monospace;
+  font-size: 1em;
+}
+
+.markdown-body hr {
+  box-sizing: content-box;
+  height: 0;
+  overflow: visible;
+}
+
+.markdown-body input {
+  font: inherit;
+  margin: 0;
+}
+
+.markdown-body input {
+  overflow: visible;
+}
+
+.markdown-body [type=checkbox] {
+  box-sizing: border-box;
+  padding: 0;
+}
+
+.markdown-body * {
+  box-sizing: border-box;
+}
+
+.markdown-body input {
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.markdown-body a {
+  color: #0366d6;
+  text-decoration: none;
+}
+
+.markdown-body a:hover {
+  text-decoration: underline;
+}
+
+.markdown-body strong {
+  font-weight: 600;
+}
+
+.markdown-body hr {
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid #dfe2e5;
+  height: 0;
+  margin: 15px 0;
+  overflow: hidden;
+}
+
+.markdown-body hr:before {
+  content: "";
+  display: table;
+}
+
+.markdown-body hr:after {
+  clear: both;
+  content: "";
+  display: table;
+}
+
+.markdown-body table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+
+.markdown-body td,
+.markdown-body th {
+  padding: 0;
+}
+
+.markdown-body details summary {
+  cursor: pointer;
+}
+
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3,
+.markdown-body h4,
+.markdown-body h5,
+.markdown-body h6 {
+  margin-bottom: 0;
+  margin-top: 0;
+}
+
+.markdown-body h1 {
+  font-size: 32px;
+}
+
+.markdown-body h1,
+.markdown-body h2 {
+  font-weight: 600;
+}
+
+.markdown-body h2 {
+  font-size: 24px;
+}
+
+.markdown-body h3 {
+  font-size: 20px;
+}
+
+.markdown-body h3,
+.markdown-body h4 {
+  font-weight: 600;
+}
+
+.markdown-body h4 {
+  font-size: 16px;
+}
+
+.markdown-body h5 {
+  font-size: 14px;
+}
+
+.markdown-body h5,
+.markdown-body h6 {
+  font-weight: 600;
+}
+
+.markdown-body h6 {
+  font-size: 12px;
+}
+
+.markdown-body p {
+  margin-bottom: 10px;
+  margin-top: 0;
+}
+
+.markdown-body blockquote {
+  margin: 0;
+}
+
+.markdown-body ol,
+.markdown-body ul {
+  margin-bottom: 0;
+  margin-top: 0;
+  padding-left: 0;
+}
+
+.markdown-body ol ol,
+.markdown-body ul ol {
+  list-style-type: lower-roman;
+}
+
+.markdown-body ol ol ol,
+.markdown-body ol ul ol,
+.markdown-body ul ol ol,
+.markdown-body ul ul ol {
+  list-style-type: lower-alpha;
+}
+
+.markdown-body dd {
+  margin-left: 0;
+}
+
+.markdown-body code,
+.markdown-body pre {
+  font-family: SFMono-Regular,Consolas,Liberation Mono,Menlo,Courier,monospace;
+  font-size: 12px;
+}
+
+.markdown-body pre {
+  margin-bottom: 0;
+  margin-top: 0;
+}
+
+.markdown-body input::-webkit-inner-spin-button,
+.markdown-body input::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  appearance: none;
+  margin: 0;
+}
+
+.markdown-body .border {
+  border: 1px solid #e1e4e8!important;
+}
+
+.markdown-body .border-0 {
+  border: 0!important;
+}
+
+.markdown-body .border-bottom {
+  border-bottom: 1px solid #e1e4e8!important;
+}
+
+.markdown-body .rounded-1 {
+  border-radius: 3px!important;
+}
+
+.markdown-body .bg-white {
+  background-color: #fff!important;
+}
+
+.markdown-body .bg-gray-light {
+  background-color: #fafbfc!important;
+}
+
+.markdown-body .text-gray-light {
+  color: #6a737d!important;
+}
+
+.markdown-body .mb-0 {
+  margin-bottom: 0!important;
+}
+
+.markdown-body .my-2 {
+  margin-bottom: 8px!important;
+  margin-top: 8px!important;
+}
+
+.markdown-body .pl-0 {
+  padding-left: 0!important;
+}
+
+.markdown-body .py-0 {
+  padding-bottom: 0!important;
+  padding-top: 0!important;
+}
+
+.markdown-body .pl-1 {
+  padding-left: 4px!important;
+}
+
+.markdown-body .pl-2 {
+  padding-left: 8px!important;
+}
+
+.markdown-body .py-2 {
+  padding-bottom: 8px!important;
+  padding-top: 8px!important;
+}
+
+.markdown-body .pl-3,
+.markdown-body .px-3 {
+  padding-left: 16px!important;
+}
+
+.markdown-body .px-3 {
+  padding-right: 16px!important;
+}
+
+.markdown-body .pl-4 {
+  padding-left: 24px!important;
+}
+
+.markdown-body .pl-5 {
+  padding-left: 32px!important;
+}
+
+.markdown-body .pl-6 {
+  padding-left: 40px!important;
+}
+
+.markdown-body .f6 {
+  font-size: 12px!important;
+}
+
+.markdown-body .lh-condensed {
+  line-height: 1.25!important;
+}
+
+.markdown-body .text-bold {
+  font-weight: 600!important;
+}
+
+.markdown-body:before {
+  content: "";
+  display: table;
+}
+
+.markdown-body:after {
+  clear: both;
+  content: "";
+  display: table;
+}
+
+.markdown-body>:first-child {
+  margin-top: 0!important;
+}
+
+.markdown-body>:last-child {
+  margin-bottom: 0!important;
+}
+
+.markdown-body a:not([href]) {
+  color: inherit;
+  text-decoration: none;
+}
+
+.markdown-body blockquote,
+.markdown-body dl,
+.markdown-body ol,
+.markdown-body p,
+.markdown-body pre,
+.markdown-body table,
+.markdown-body ul {
+  margin-bottom: 16px;
+  margin-top: 0;
+}
+
+.markdown-body hr {
+  background-color: #e1e4e8;
+  border: 0;
+  height: .25em;
+  margin: 24px 0;
+  padding: 0;
+}
+
+.markdown-body blockquote {
+  border-left: .25em solid #dfe2e5;
+  color: #6a737d;
+  padding: 0 1em;
+}
+
+.markdown-body blockquote>:first-child {
+  margin-top: 0;
+}
+
+.markdown-body blockquote>:last-child {
+  margin-bottom: 0;
+}
+
+.markdown-body kbd {
+  background-color: #fafbfc;
+  border: 1px solid #c6cbd1;
+  border-bottom-color: #959da5;
+  border-radius: 3px;
+  box-shadow: inset 0 -1px 0 #959da5;
+  color: #444d56;
+  display: inline-block;
+  font-size: 11px;
+  line-height: 10px;
+  padding: 3px 5px;
+  vertical-align: middle;
+}
+
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3,
+.markdown-body h4,
+.markdown-body h5,
+.markdown-body h6 {
+  font-weight: 600;
+  line-height: 1.25;
+  margin-bottom: 16px;
+  margin-top: 24px;
+}
+
+.markdown-body h1 {
+  font-size: 2em;
+}
+
+.markdown-body h1,
+.markdown-body h2 {
+  border-bottom: 1px solid #eaecef;
+  padding-bottom: .3em;
+}
+
+.markdown-body h2 {
+  font-size: 1.5em;
+}
+
+.markdown-body h3 {
+  font-size: 1.25em;
+}
+
+.markdown-body h4 {
+  font-size: 1em;
+}
+
+.markdown-body h5 {
+  font-size: .875em;
+}
+
+.markdown-body h6 {
+  color: #6a737d;
+  font-size: .85em;
+}
+
+.markdown-body ol,
+.markdown-body ul {
+  padding-left: 2em;
+}
+
+.markdown-body ol ol,
+.markdown-body ol ul,
+.markdown-body ul ol,
+.markdown-body ul ul {
+  margin-bottom: 0;
+  margin-top: 0;
+}
+
+.markdown-body li {
+  word-wrap: break-all;
+}
+
+.markdown-body li>p {
+  margin-top: 16px;
+}
+
+.markdown-body li+li {
+  margin-top: .25em;
+}
+
+.markdown-body dl {
+  padding: 0;
+}
+
+.markdown-body dl dt {
+  font-size: 1em;
+  font-style: italic;
+  font-weight: 600;
+  margin-top: 16px;
+  padding: 0;
+}
+
+.markdown-body dl dd {
+  margin-bottom: 16px;
+  padding: 0 16px;
+}
+
+.markdown-body table {
+  display: block;
+  overflow: auto;
+  width: 100%;
+}
+
+.markdown-body table th {
+  font-weight: 600;
+}
+
+.markdown-body table td,
+.markdown-body table th {
+  border: 1px solid #dfe2e5;
+  padding: 6px 13px;
+}
+
+.markdown-body table tr {
+  background-color: #fff;
+  border-top: 1px solid #c6cbd1;
+}
+
+.markdown-body table tr:nth-child(2n) {
+  background-color: #f6f8fa;
+}
+
+.markdown-body img {
+  background-color: #fff;
+  box-sizing: content-box;
+  max-width: 100%;
+}
+
+.markdown-body img[align=right] {
+  padding-left: 20px;
+}
+
+.markdown-body img[align=left] {
+  padding-right: 20px;
+}
+
+.markdown-body code {
+  background-color: rgba(27,31,35,.05);
+  border-radius: 3px;
+  font-size: 85%;
+  margin: 0;
+  padding: .2em .4em;
+}
+
+.markdown-body pre {
+  word-wrap: normal;
+}
+
+.markdown-body pre>code {
+  background: transparent;
+  border: 0;
+  font-size: 100%;
+  margin: 0;
+  padding: 0;
+  white-space: pre;
+  word-break: normal;
+}
+
+.markdown-body .highlight {
+  margin-bottom: 16px;
+}
+
+.markdown-body .highlight pre {
+  margin-bottom: 0;
+  word-break: normal;
+}
+
+.markdown-body .highlight pre,
+.markdown-body pre {
+  background-color: #f6f8fa;
+  border-radius: 3px;
+  font-size: 85%;
+  line-height: 1.45;
+  overflow: auto;
+  padding: 16px;
+}
+
+.markdown-body pre code {
+  background-color: transparent;
+  border: 0;
+  display: inline;
+  line-height: inherit;
+  margin: 0;
+  max-width: auto;
+  overflow: visible;
+  padding: 0;
+  word-wrap: normal;
+}
+
+.markdown-body .commit-tease-sha {
+  color: #444d56;
+  display: inline-block;
+  font-family: SFMono-Regular,Consolas,Liberation Mono,Menlo,Courier,monospace;
+  font-size: 90%;
+}
+
+.markdown-body .blob-wrapper {
+  border-bottom-left-radius: 3px;
+  border-bottom-right-radius: 3px;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+
+.markdown-body .blob-wrapper-embedded {
+  max-height: 240px;
+  overflow-y: auto;
+}
+
+.markdown-body .blob-num {
+  -moz-user-select: none;
+  -ms-user-select: none;
+  -webkit-user-select: none;
+  color: rgba(27,31,35,.3);
+  cursor: pointer;
+  font-family: SFMono-Regular,Consolas,Liberation Mono,Menlo,Courier,monospace;
+  font-size: 12px;
+  line-height: 20px;
+  min-width: 50px;
+  padding-left: 10px;
+  padding-right: 10px;
+  text-align: right;
+  user-select: none;
+  vertical-align: top;
+  white-space: nowrap;
+  width: 1%;
+}
+
+.markdown-body .blob-num:hover {
+  color: rgba(27,31,35,.6);
+}
+
+.markdown-body .blob-num:before {
+  content: attr(data-line-number);
+}
+
+.markdown-body .blob-code {
+  line-height: 20px;
+  padding-left: 10px;
+  padding-right: 10px;
+  position: relative;
+  vertical-align: top;
+}
+
+.markdown-body .blob-code-inner {
+  color: #24292e;
+  font-family: SFMono-Regular,Consolas,Liberation Mono,Menlo,Courier,monospace;
+  font-size: 12px;
+  overflow: visible;
+  white-space: pre;
+  word-wrap: normal;
+}
+
+.markdown-body .pl-token.active,
+.markdown-body .pl-token:hover {
+  background: #ffea7f;
+  cursor: pointer;
+}
+
+.markdown-body kbd {
+  background-color: #fafbfc;
+  border: 1px solid #d1d5da;
+  border-bottom-color: #c6cbd1;
+  border-radius: 3px;
+  box-shadow: inset 0 -1px 0 #c6cbd1;
+  color: #444d56;
+  display: inline-block;
+  font: 11px SFMono-Regular,Consolas,Liberation Mono,Menlo,Courier,monospace;
+  line-height: 10px;
+  padding: 3px 5px;
+  vertical-align: middle;
+}
+
+.markdown-body :checked+.radio-label {
+  border-color: #0366d6;
+  position: relative;
+  z-index: 1;
+}
+
+.markdown-body .tab-size[data-tab-size="1"] {
+  -moz-tab-size: 1;
+  tab-size: 1;
+}
+
+.markdown-body .tab-size[data-tab-size="2"] {
+  -moz-tab-size: 2;
+  tab-size: 2;
+}
+
+.markdown-body .tab-size[data-tab-size="3"] {
+  -moz-tab-size: 3;
+  tab-size: 3;
+}
+
+.markdown-body .tab-size[data-tab-size="4"] {
+  -moz-tab-size: 4;
+  tab-size: 4;
+}
+
+.markdown-body .tab-size[data-tab-size="5"] {
+  -moz-tab-size: 5;
+  tab-size: 5;
+}
+
+.markdown-body .tab-size[data-tab-size="6"] {
+  -moz-tab-size: 6;
+  tab-size: 6;
+}
+
+.markdown-body .tab-size[data-tab-size="7"] {
+  -moz-tab-size: 7;
+  tab-size: 7;
+}
+
+.markdown-body .tab-size[data-tab-size="8"] {
+  -moz-tab-size: 8;
+  tab-size: 8;
+}
+
+.markdown-body .tab-size[data-tab-size="9"] {
+  -moz-tab-size: 9;
+  tab-size: 9;
+}
+
+.markdown-body .tab-size[data-tab-size="10"] {
+  -moz-tab-size: 10;
+  tab-size: 10;
+}
+
+.markdown-body .tab-size[data-tab-size="11"] {
+  -moz-tab-size: 11;
+  tab-size: 11;
+}
+
+.markdown-body .tab-size[data-tab-size="12"] {
+  -moz-tab-size: 12;
+  tab-size: 12;
+}
+
+.markdown-body .task-list-item {
+  list-style-type: none;
+}
+
+.markdown-body .task-list-item+.task-list-item {
+  margin-top: 3px;
+}
+
+.markdown-body .task-list-item input {
+  margin: 0 .2em .25em -1.6em;
+  vertical-align: middle;
+}
+
+.markdown-body hr {
+  border-bottom-color: #eee;
+}
+
+.markdown-body .pl-0 {
+  padding-left: 0!important;
+}
+
+.markdown-body .pl-1 {
+  padding-left: 4px!important;
+}
+
+.markdown-body .pl-2 {
+  padding-left: 8px!important;
+}
+
+.markdown-body .pl-3 {
+  padding-left: 16px!important;
+}
+
+.markdown-body .pl-4 {
+  padding-left: 24px!important;
+}
+
+.markdown-body .pl-5 {
+  padding-left: 32px!important;
+}
+
+.markdown-body .pl-6 {
+  padding-left: 40px!important;
+}
+
+.markdown-body .pl-7 {
+  padding-left: 48px!important;
+}
+
+.markdown-body .pl-8 {
+  padding-left: 64px!important;
+}
+
+.markdown-body .pl-9 {
+  padding-left: 80px!important;
+}
+
+.markdown-body .pl-10 {
+  padding-left: 96px!important;
+}
+
+.markdown-body .pl-11 {
+  padding-left: 112px!important;
+}
+
+.markdown-body .pl-12 {
+  padding-left: 128px!important;
+}
+
+/*# sourceURL=webpack://./node_modules/github-markdown-css/github-markdown.css */
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly8uL25vZGVfbW9kdWxlcy9naXRodWItbWFya2Rvd24tY3NzL2dpdGh1Yi1tYXJrZG93bi5jc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7RUFDRSwwQkFBMEI7RUFDMUIsMkRBQXF0RTtBQUN2dEU7O0FBRUE7RUFDRSxxQkFBcUI7RUFDckIsa0JBQWtCO0VBQ2xCLDJCQUEyQjtBQUM3Qjs7QUFFQTtFQUNFLFdBQVc7RUFDWCxjQUFjO0VBQ2Qsa0JBQWtCO0VBQ2xCLGtCQUFrQjtBQUNwQjs7QUFFQTtFQUNFLGFBQWE7QUFDZjs7QUFFQTs7Ozs7O0VBTUUsY0FBYztFQUNkLHNCQUFzQjtFQUN0QixrQkFBa0I7QUFDcEI7O0FBRUE7Ozs7OztFQU1FLHFCQUFxQjtBQUN2Qjs7QUFFQTs7Ozs7O0VBTUUsbUJBQW1CO0FBQ3JCOztBQUVBO0VBQ0UsMEJBQTBCO0VBQzFCLDhCQUE4QjtFQUM5QixjQUFjO0VBQ2QsZ0JBQWdCO0VBQ2hCLGtJQUFrSTtFQUNsSSxlQUFlO0VBQ2YsZ0JBQWdCO0VBQ2hCLHFCQUFxQjtBQUN2Qjs7QUFFQTtFQUNFLGNBQWM7QUFDaEI7O0FBRUE7O0VBRUUsY0FBYztBQUNoQjs7QUFFQTs7RUFFRSxjQUFjO0FBQ2hCOztBQUVBOztFQUVFLGNBQWM7QUFDaEI7O0FBRUE7RUFDRSxjQUFjO0FBQ2hCOztBQUVBO0VBQ0UsY0FBYztBQUNoQjs7QUFFQTs7Ozs7OztFQU9FLGNBQWM7QUFDaEI7O0FBRUE7O0VBRUUsY0FBYztBQUNoQjs7QUFFQTtFQUNFLGNBQWM7QUFDaEI7O0FBRUE7RUFDRSx5QkFBeUI7RUFDekIsY0FBYztBQUNoQjs7QUFFQTtFQUNFLHlCQUF5QjtFQUN6QixjQUFjO0FBQ2hCOztBQUVBO0VBQ0UsYUFBYTtBQUNmOztBQUVBO0VBQ0UsY0FBYztFQUNkLGdCQUFnQjtBQUNsQjs7QUFFQTtFQUNFLGNBQWM7QUFDaEI7O0FBRUE7OztFQUdFLGNBQWM7RUFDZCxnQkFBZ0I7QUFDbEI7O0FBRUE7RUFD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 */
+  </style>
+  <style>
+  /**
+ * prism.js default theme for JavaScript, CSS and HTML
+ * Based on dabblet (http://dabblet.com)
+ * @author Lea Verou
+ */
+
+code[class*="language-"],
+pre[class*="language-"] {
+	color: black;
+	background: none;
+	text-shadow: 0 1px white;
+	font-family: Consolas, Monaco, 'Andale Mono', 'Ubuntu Mono', monospace;
+	font-size: 1em;
+	text-align: left;
+	white-space: pre;
+	word-spacing: normal;
+	word-break: normal;
+	word-wrap: normal;
+	line-height: 1.5;
+
+	-moz-tab-size: 4;
+	-o-tab-size: 4;
+	tab-size: 4;
+
+	-webkit-hyphens: none;
+	-moz-hyphens: none;
+	-ms-hyphens: none;
+	hyphens: none;
+}
+
+pre[class*="language-"]::-moz-selection, pre[class*="language-"] ::-moz-selection,
+code[class*="language-"]::-moz-selection, code[class*="language-"] ::-moz-selection {
+	text-shadow: none;
+	background: #b3d4fc;
+}
+
+pre[class*="language-"]::selection, pre[class*="language-"] ::selection,
+code[class*="language-"]::selection, code[class*="language-"] ::selection {
+	text-shadow: none;
+	background: #b3d4fc;
+}
+
+@media print {
+	code[class*="language-"],
+	pre[class*="language-"] {
+		text-shadow: none;
+	}
+}
+
+/* Code blocks */
+pre[class*="language-"] {
+	padding: 1em;
+	margin: .5em 0;
+	overflow: auto;
+}
+
+:not(pre) > code[class*="language-"],
+pre[class*="language-"] {
+	background: #f5f2f0;
+}
+
+/* Inline code */
+:not(pre) > code[class*="language-"] {
+	padding: .1em;
+	border-radius: .3em;
+	white-space: normal;
+}
+
+.token.comment,
+.token.prolog,
+.token.doctype,
+.token.cdata {
+	color: slategray;
+}
+
+.token.punctuation {
+	color: #999;
+}
+
+.token.namespace {
+	opacity: .7;
+}
+
+.token.property,
+.token.tag,
+.token.boolean,
+.token.number,
+.token.constant,
+.token.symbol,
+.token.deleted {
+	color: #905;
+}
+
+.token.selector,
+.token.attr-name,
+.token.string,
+.token.char,
+.token.builtin,
+.token.inserted {
+	color: #690;
+}
+
+.token.operator,
+.token.entity,
+.token.url,
+.language-css .token.string,
+.style .token.string {
+	color: #9a6e3a;
+	/* This background color was intended by the author of this theme. */
+	background: hsla(0, 0%, 100%, .5);
+}
+
+.token.atrule,
+.token.attr-value,
+.token.keyword {
+	color: #07a;
+}
+
+.token.function,
+.token.class-name {
+	color: #DD4A68;
+}
+
+.token.regex,
+.token.important,
+.token.variable {
+	color: #e90;
+}
+
+.token.important,
+.token.bold {
+	font-weight: bold;
+}
+.token.italic {
+	font-style: italic;
+}
+
+.token.entity {
+	cursor: help;
+}
+
+/*# sourceURL=webpack://./node_modules/prismjs/themes/prism.css */
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly8uL25vZGVfbW9kdWxlcy9wcmlzbWpzL3RoZW1lcy9wcmlzbS5jc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUE7Ozs7RUFJRTs7QUFFRjs7Q0FFQyxZQUFZO0NBQ1osZ0JBQWdCO0NBQ2hCLHdCQUF3QjtDQUN4QixzRUFBc0U7Q0FDdEUsY0FBYztDQUNkLGdCQUFnQjtDQUNoQixnQkFBZ0I7Q0FDaEIsb0JBQW9CO0NBQ3BCLGtCQUFrQjtDQUNsQixpQkFBaUI7Q0FDakIsZ0JBQWdCOztDQUVoQixnQkFBZ0I7Q0FDaEIsY0FBYztDQUNkLFdBQVc7O0NBRVgscUJBQXFCO0NBQ3JCLGtCQUFrQjtDQUNsQixpQkFBaUI7Q0FDakIsYUFBYTtBQUNkOztBQUVBOztDQUVDLGlCQUFpQjtDQUNqQixtQkFBbUI7QUFDcEI7O0FBRUE7O0NBRUMsaUJBQWlCO0NBQ2pCLG1CQUFtQjtBQUNwQjs7QUFFQTtDQUNDOztFQUVDLGlCQUFpQjtDQUNsQjtBQUNEOztBQUVBLGdCQUFnQjtBQUNoQjtDQUNDLFlBQVk7Q0FDWixjQUFjO0NBQ2QsY0FBYztBQUNmOztBQUVBOztDQUVDLG1CQUFtQjtBQUNwQjs7QUFFQSxnQkFBZ0I7QUFDaEI7Q0FDQyxhQUFhO0NBQ2IsbUJBQW1CO0NBQ25CLG1CQUFtQjtBQUNwQjs7QUFFQTs7OztDQUlDLGdCQUFnQjtBQUNqQjs7QUFFQTtDQUNDLFdBQVc7QUFDWjs7QUFFQTtDQUNDLFdBQVc7QUFDWjs7QUFFQTs7Ozs7OztDQU9DLFdBQVc7QUFDWjs7QUFFQTs7Ozs7O0NBTUMsV0FBVztBQUNaOztBQUVBOzs7OztDQUtDLGNBQWM7Q0FDZCxvRUFBb0U7Q0FDcEUsaUNBQWlDO0FBQ2xDOztBQUVBOzs7Q0FHQyxXQUFXO0FBQ1o7O0FBRUE7O0NBRUMsY0FBYztBQUNmOztBQUVBOzs7Q0FHQyxXQUFXO0FBQ1o7O0FBRUE7O0NBRUMsaUJBQWlCO0FBQ2xCO0FBQ0E7Q0FDQyxrQkFBa0I7QUFDbkI7O0FBRUE7Q0FDQyxZQUFZO0FBQ2IiLCJzb3VyY2VSb290IjoiIn0= */
+  </style>
+  <style>
+  
+  </style>
+  <style>
+    .markdown-body {
+      font-family: -apple-system,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;
+      box-sizing: border-box;
+      min-width: 200px;
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 45px;
+    }
+
+    @media not print {
+      .markdown-body {
+        padding: 45px;
+      }
+
+      @media (max-width: 767px) {
+        .markdown-body {
+          padding: 15px;
+        }
+      }
+    }
+
+    .hf-container {
+      color: #24292e;
+      line-height: 1.3;
+    }
+
+    .markdown-body .highlight pre,
+    .markdown-body pre {
+      white-space: pre-wrap;
+    }
+    .markdown-body table {
+      display: table;
+    }
+    .markdown-body img[data-align="center"] {
+      display: block;
+      margin: 0 auto;
+    }
+    .markdown-body img[data-align="right"] {
+      display: block;
+      margin: 0 0 0 auto;
+    }
+    .markdown-body li.task-list-item {
+      list-style-type: none;
+    }
+    .markdown-body li > [type=checkbox] {
+      margin: 0 0 0 -1.3em;
+    }
+    .markdown-body input[type="checkbox"] ~ p {
+      margin-top: 0;
+      display: inline-block;
+    }
+    .markdown-body ol ol,
+    .markdown-body ul ol {
+      list-style-type: decimal;
+    }
+    .markdown-body ol ol ol,
+    .markdown-body ol ul ol,
+    .markdown-body ul ol ol,
+    .markdown-body ul ul ol {
+      list-style-type: decimal;
+    }
+  </style>
+  <style>.markdown-body a.footnote-ref {
+  text-decoration: none;
+}
+
+.footnotes {
+  font-size: .85em;
+  opacity: .8;
+}
+
+.footnotes li[role="doc-endnote"] {
+  position: relative;
+}
+
+.footnotes .footnote-back {
+  position: absolute;
+  font-family: initial;
+  top: .2em;
+  right: 1em;
+  text-decoration: none;
+}
+
+.inline-math.invalid,
+.multiple-math.invalid {
+  color: rgb(255, 105, 105);
+}
+
+.toc-container {
+  width: 100%;
+}
+
+.toc-container .toc-title {
+  font-weight: 700;
+  font-size: 1.2em;
+  margin-bottom: 0;
+}
+
+.toc-container li,
+.toc-container ul,
+.toc-container ul li {
+  list-style: none !important;
+}
+
+.toc-container > ul {
+  padding-left: 0;
+}
+
+.toc-container ul li span {
+  display : flex;
+}
+
+.toc-container ul li span a {
+  color: inherit;
+  text-decoration: none;
+}
+.toc-container ul li span a:hover {
+  color: inherit;
+  text-decoration: none;
+}
+
+.toc-container ul li span span.dots {
+  flex: 1;
+  height: 0.65em;
+  margin: 0 10px;
+  border-bottom: 2px dotted black;
+}
+
+/*# sourceURL=webpack://./src/muya/lib/assets/styles/exportStyle.css */
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly8uL3NyYy9tdXlhL2xpYi9hc3NldHMvc3R5bGVzL2V4cG9ydFN0eWxlLmNzcyJdLCJuYW1lcyI6W10sIm1hcHBpbmdzIjoiQUFBQTtFQUNFLHFCQUFxQjtBQUN2Qjs7QUFFQTtFQUNFLGdCQUFnQjtFQUNoQixXQUFXO0FBQ2I7O0FBRUE7RUFDRSxrQkFBa0I7QUFDcEI7O0FBRUE7RUFDRSxrQkFBa0I7RUFDbEIsb0JBQW9CO0VBQ3BCLFNBQVM7RUFDVCxVQUFVO0VBQ1YscUJBQXFCO0FBQ3ZCOztBQUVBOztFQUVFLHlCQUF5QjtBQUMzQjs7QUFFQTtFQUNFLFdBQVc7QUFDYjs7QUFFQTtFQUNFLGdCQUFnQjtFQUNoQixnQkFBZ0I7RUFDaEIsZ0JBQWdCO0FBQ2xCOztBQUVBOzs7RUFHRSwyQkFBMkI7QUFDN0I7O0FBRUE7RUFDRSxlQUFlO0FBQ2pCOztBQUVBO0VBQ0UsY0FBYztBQUNoQjs7QUFFQTtFQUNFLGNBQWM7RUFDZCxxQkFBcUI7QUFDdkI7QUFDQTtFQUNFLGNBQWM7RUFDZCxxQkFBcUI7QUFDdkI7O0FBRUE7RUFDRSxPQUFPO0VBQ1AsY0FBYztFQUNkLGNBQWM7RUFDZCwrQkFBK0I7QUFDakMiLCJzb3VyY2VSb290IjoiIn0= */</style>
+  <style>.markdown-body{}pre.front-matter{display:none!important;}/** Liber **/
+
+.hf-container,
+.markdown-body {
+  font-family: "Source Sans Pro","Segoe UI","Helvetica Neue","Open Sans",sans-serif,"Apple Color Emoji","Segoe UI Emoji";
+  font-size: 16px;
+  line-height: 1.3;
+  color: #212121;
+}
+
+:root {
+  --footerHeaderBorderColor: #1c1c1c;
+}
+.hf-container {
+  font-size: 0.75em;
+}
+.page-header:not(.simple) .hf-container {
+  padding-bottom: 2px;
+  border-bottom: 1px solid var(--footerHeaderBorderColor);
+}
+.page-footer:not(.simple) .hf-container {
+  padding-top: 2px;
+  border-top: 1px solid var(--footerHeaderBorderColor);
+}
+
+.footnotes {
+  font-size: 0.75em;
+  opacity: 0.9;
+}
+.footnotes > hr:first-of-type {
+  width: 250px;
+  height: 1px;
+  background: var(--footerHeaderBorderColor);
+}
+.footnotes > ol > li > p {
+  margin-top: 4px;
+  margin-bottom: 4px;
+}
+.footnotes .footnote-back {
+  color: #212121;
+}
+.markdown-body a.footnote-ref {
+  color: #212121;
+}
+
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3,
+.markdown-body h4,
+.markdown-body h5,
+.markdown-body h6 {
+  font-weight: 600;
+  color: #282828;
+}
+
+.markdown-body h1 {
+  font-size: 1.8em;
+}
+.markdown-body h2 {
+  font-size: 1.6em;
+}
+.markdown-body h3 {
+  font-size: 1.4em;
+}
+.markdown-body h4,
+.markdown-body h5 {
+  font-size: 1.2em;
+}
+.markdown-body h6 {
+  font-size: 1em;
+  font-weight: 400;
+}
+
+.markdown-body h1,
+.markdown-body h2 {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.markdown-body hr {
+  background-color: #d7d8d9;
+  height: 1px;
+}
+
+.markdown-body .highlight pre,
+.markdown-body pre {
+  background-color: #f6f8fa;
+  border: 1px solid #e5e5e5;
+  border-radius: 0;
+}
+
+/*# sourceURL=webpack://./src/renderer/assets/themes/export/liber.theme.css */
+/*# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbIndlYnBhY2s6Ly8uL3NyYy9yZW5kZXJlci9hc3NldHMvdGhlbWVzL2V4cG9ydC9saWJlci50aGVtZS5jc3MiXSwibmFtZXMiOltdLCJtYXBwaW5ncyI6IkFBQUEsWUFBWTs7QUFFWjs7RUFFRSxzSEFBc0g7RUFDdEgsZUFBZTtFQUNmLGdCQUFnQjtFQUNoQixjQUFjO0FBQ2hCOztBQUVBO0VBQ0Usa0NBQWtDO0FBQ3BDO0FBQ0E7RUFDRSxpQkFBaUI7QUFDbkI7QUFDQTtFQUNFLG1CQUFtQjtFQUNuQix1REFBdUQ7QUFDekQ7QUFDQTtFQUNFLGdCQUFnQjtFQUNoQixvREFBb0Q7QUFDdEQ7O0FBRUE7RUFDRSxpQkFBaUI7RUFDakIsWUFBWTtBQUNkO0FBQ0E7RUFDRSxZQUFZO0VBQ1osV0FBVztFQUNYLDBDQUEwQztBQUM1QztBQUNBO0VBQ0UsZUFBZTtFQUNmLGtCQUFrQjtBQUNwQjtBQUNBO0VBQ0UsY0FBYztBQUNoQjtBQUNBO0VBQ0UsY0FBYztBQUNoQjs7QUFFQTs7Ozs7O0VBTUUsZ0JBQWdCO0VBQ2hCLGNBQWM7QUFDaEI7O0FBRUE7RUFDRSxnQkFBZ0I7QUFDbEI7QUFDQTtFQUNFLGdCQUFnQjtBQUNsQjtBQUNBO0VBQ0UsZ0JBQWdCO0FBQ2xCO0FBQ0E7O0VBRUUsZ0JBQWdCO0FBQ2xCO0FBQ0E7RUFDRSxjQUFjO0VBQ2QsZ0JBQWdCO0FBQ2xCOztBQUVBOztFQUVFLG1CQUFtQjtFQUNuQixpQkFBaUI7QUFDbkI7O0FBRUE7RUFDRSx5QkFBeUI7RUFDekIsV0FBVztBQUNiOztBQUVBOztFQUVFLHlCQUF5QjtFQUN6Qix5QkFBeUI7RUFDekIsZ0JBQWdCO0FBQ2xCIiwic291cmNlUm9vdCI6IiJ9 */</style>
+</head>
+<body>
+  <article class="markdown-body"><h1 class="atx" id="flight-rules-for-git">Flight rules for Git</h1>
+<p>🌍
+<em><a href="README.md">English</a> ∙ <a href="README_es.md">Español</a>  ∙  <a href="README_ru.md">Русский</a> ∙ <a href="README_zh-TW.md">繁體中文</a> ∙ <a href="README_zh-CN.md">简体中文</a> ∙ <a href="README_kr.md">한국어</a>  ∙  <a href="README_vi.md">Tiếng Việt</a> ∙ <a href="README_fr.md">Français</a> ∙ <a href="README_ja.md">日本語</a></em></p>
+<h4 class="atx" id="what-are-andquotflight-rulesandquot">What are "flight rules"?</h4>
+<p>A guide for astronauts (now, programmers using Git) about what to do when things go wrong.</p>
+<blockquote>
+<p> <em>Flight Rules</em> are the hard-earned body of knowledge recorded in manuals that list, step-by-step, what to do if X occurs, and why. Essentially, they are extremely detailed, scenario-specific standard operating procedures. [...]</p>
+</blockquote>
+<blockquote>
+<p>NASA has been capturing our missteps, disasters and solutions since the early 1960s, when Mercury-era ground teams first started gathering "lessons learned" into a compendium that now lists thousands of problematic situations, from engine failure to busted hatch handles to computer glitches, and their solutions.</p>
+</blockquote>
+<p>— Chris Hadfield, <em>An Astronaut's Guide to Life on Earth</em>.</p>
+<h4 class="atx" id="conventions-for-this-document">Conventions for this document</h4>
+<p>For clarity's sake all examples in this document use a customized bash prompt in order to indicate the current branch and whether or not there are staged changes. The branch is enclosed in parentheses, and a <code>*</code> next to the branch name indicates staged changes.</p>
+<p>All commands should work for at least git version 2.13.0. See the <a href="https://www.git-scm.com/">git website</a> to update your local git version.</p>
+<p><a href="https://gitter.im/k88hudson/git-flight-rules?utm_source=badge&amp;utm_medium=badge&amp;utm_campaign=pr-badge&amp;utm_content=badge"><img alt="Join the chat at https://gitter.im/k88hudson/git-flight-rules" src="https://badges.gitter.im/Join%20Chat.svg"></a></p>
+
+
+
+
+<p><strong>Table of Contents</strong>  <em>generated with <a href="https://github.com/thlorenz/doctoc">DocToc</a></em></p>
+<ul>
+<li><a href="#repositories">Repositories</a><ul>
+<li><a href="#i-want-to-start-a-local-repository">I want to start a local repository</a></li>
+<li><a href="#i-want-to-clone-a-remote-repository">I want to clone a remote repository</a></li>
+<li><a href="#i-set-the-wrong-remote-repository">I set the wrong remote repository</a></li>
+<li><a href="#i-want-to-add-code-to-someone-elses-repository">I want to add code to someone else's repository</a><ul>
+<li><a href="#suggesting-code-via-pull-requests">Suggesting code via pull requests</a></li>
+<li><a href="#suggesting-code-via-patches">Suggesting code via patches</a></li>
+<li><a href="#i-need-to-update-my-fork-with-latest-updates-from-the-original-repository">I need to update my fork with latest updates from the original repository</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="#editing-commits">Editing Commits</a><ul>
+<li><a href="#what-did-i-just-commit">What did I just commit?</a></li>
+<li><a href="#i-wrote-the-wrong-thing-in-a-commit-message">I wrote the wrong thing in a commit message</a></li>
+<li><a href="#i-committed-with-the-wrong-name-and-email-configured">I committed with the wrong name and email configured</a></li>
+<li><a href="#i-want-to-remove-a-file-from-the-previous-commit">I want to remove a file from the previous commit</a></li>
+<li><a href="#i-want-to-move-a-change-from-one-commit-to-another">I want to move a change from one commit to another</a></li>
+<li><a href="#i-want-to-delete-or-remove-my-last-commit">I want to delete or remove my last commit</a></li>
+<li><a href="#deleteremove-arbitrary-commit">Delete/remove arbitrary commit</a></li>
+<li><a href="#i-tried-to-push-my-amended-commit-to-a-remote-but-i-got-an-error-message">I tried to push my amended commit to a remote, but I got an error message</a></li>
+<li><a href="#i-accidentally-did-a-hard-reset-and-i-want-my-changes-back">I accidentally did a hard reset, and I want my changes back</a></li>
+<li><a href="#i-accidentally-committed-and-pushed-a-merge">I accidentally committed and pushed a merge</a></li>
+<li><a href="#i-accidentally-committed-and-pushed-files-containing-sensitive-data">I accidentally committed and pushed files containing sensitive data</a></li>
+<li><a href="#i-want-to-remove-a-large-file-from-ever-existing-in-repo-history">I want to remove a large file from ever existing in repo history</a><ul>
+<li><a href="#recommended-technique-use-third-party-bfg">Recommended Technique: Use third-party bfg</a></li>
+<li><a href="#built-in-technique-use-git-filter-branch">Built-in Technique: Use git-filter-branch</a></li>
+<li><a href="#final-step-pushing-your-changed-repo-history">Final Step: Pushing your changed repo history</a></li>
+</ul>
+</li>
+<li><a href="#i-need-to-change-the-content-of-a-commit-which-is-not-my-last">I need to change the content of a commit which is not my last</a></li>
+</ul>
+</li>
+<li><a href="#staging">Staging</a><ul>
+<li><a href="#i-want-to-stage-all-tracked-files-and-leave-untracked-files">I want to stage all tracked files and leave untracked files</a><ul>
+<li><a href="#to-stage-part-of-tracked-files">To stage part of tracked files</a></li>
+</ul>
+</li>
+<li><a href="#i-want-to-stage-all-untracked-files-and-leave-tracked-files">I want to stage all untracked files and leave tracked files</a></li>
+<li><a href="#i-need-to-add-staged-changes-to-the-previous-commit">I need to add staged changes to the previous commit</a></li>
+<li><a href="#i-want-to-stage-part-of-a-new-file-but-not-the-whole-file">I want to stage part of a new file, but not the whole file</a></li>
+<li><a href="#i-want-to-add-changes-in-one-file-to-two-different-commits">I want to add changes in one file to two different commits</a></li>
+<li><a href="#i-staged-too-many-edits-and-i-want-to-break-them-out-into-a-separate-commit">I staged too many edits, and I want to break them out into a separate commit</a></li>
+<li><a href="#i-want-to-stage-my-unstaged-edits-and-unstage-my-staged-edits">I want to stage my unstaged edits, and unstage my staged edits</a></li>
+<li><a href="#i-want-to-unstage-a-specific-staged-file">I want to unstage a specific staged file</a></li>
+<li><a href="#i-want-to-choose-which-entire-files-to-stage">I want to choose which entire files to stage</a></li>
+</ul>
+</li>
+<li><a href="#discarding-changes">Discarding changes</a><ul>
+<li><a href="#i-want-to-discard-my-local-uncommitted-changes-staged-and-unstaged">I want to discard my local uncommitted changes (staged and unstaged)</a></li>
+<li><a href="#i-want-to-discard-specific-unstaged-changes">I want to discard specific unstaged changes</a></li>
+<li><a href="#i-want-to-discard-specific-unstaged-files">I want to discard specific unstaged files</a></li>
+<li><a href="#i-want-to-discard-only-my-unstaged-local-changes">I want to discard only my unstaged local changes</a></li>
+<li><a href="#i-want-to-discard-all-of-my-untracked-files">I want to discard all of my untracked files</a></li>
+</ul>
+</li>
+<li><a href="#branches">Branches</a><ul>
+<li><a href="#i-want-to-list-all-branches">I want to list all branches</a></li>
+<li><a href="#create-a-branch-from-a-commit">Create a branch from a commit</a></li>
+<li><a href="#i-pulled-frominto-the-wrong-branch">I pulled from/into the wrong branch</a></li>
+<li><a href="#i-want-to-discard-local-commits-so-my-branch-is-the-same-as-one-on-the-server">I want to discard local commits so my branch is the same as one on the server</a></li>
+<li><a href="#i-want-to-move-my-unstaged-edits-to-a-new-branch">I want to move my unstaged edits to a new branch</a></li>
+<li><a href="#i-want-to-move-my-unstaged-edits-to-a-different-existing-branch">I want to move my unstaged edits to a different, existing branch</a></li>
+<li><a href="#i-committed-to-main-instead-of-a-new-branch">I committed to main instead of a new branch</a></li>
+<li><a href="#i-want-to-keep-the-whole-file-from-another-ref-ish">I want to keep the whole file from another ref-ish</a></li>
+<li><a href="#i-made-several-commits-on-a-single-branch-that-should-be-on-different-branches">I made several commits on a single branch that should be on different branches</a></li>
+<li><a href="#i-want-to-delete-local-branches-that-were-deleted-upstream">I want to delete local branches that were deleted upstream</a></li>
+<li><a href="#i-accidentally-deleted-my-branch">I accidentally deleted my branch</a></li>
+<li><a href="#i-want-to-delete-a-branch">I want to delete a branch</a></li>
+<li><a href="#i-want-to-delete-multiple-branches">I want to delete multiple branches</a></li>
+<li><a href="#i-want-to-rename-a-branch">I want to rename a branch</a></li>
+<li><a href="#i-want-to-checkout-to-a-remote-branch-that-someone-else-is-working-on">I want to checkout to a remote branch that someone else is working on</a></li>
+<li><a href="#i-want-to-create-a-new-remote-branch-from-current-local-one">I want to create a new remote branch from current local one</a></li>
+<li><a href="#i-want-to-set-a-remote-branch-as-the-upstream-for-a-local-branch">I want to set a remote branch as the upstream for a local branch</a></li>
+<li><a href="#i-want-to-set-my-head-to-track-the-default-remote-branch">I want to set my HEAD to track the default remote branch</a></li>
+<li><a href="#i-made-changes-on-the-wrong-branch">I made changes on the wrong branch</a></li>
+<li><a href="#i-want-to-split-a-branch-into-two">I want to split a branch into two</a></li>
+</ul>
+</li>
+<li><a href="#rebasing-and-merging">Rebasing and Merging</a><ul>
+<li><a href="#i-want-to-undo-rebasemerge">I want to undo rebase/merge</a></li>
+<li><a href="#i-rebased-but-i-dont-want-to-force-push">I rebased, but I don't want to force push</a></li>
+<li><a href="#i-need-to-combine-commits">I need to combine commits</a><ul>
+<li><a href="#safe-merging-strategy">Safe merging strategy</a></li>
+<li><a href="#i-need-to-merge-a-branch-into-a-single-commit">I need to merge a branch into a single commit</a></li>
+<li><a href="#i-want-to-combine-only-unpushed-commits">I want to combine only unpushed commits</a></li>
+<li><a href="#i-need-to-abort-the-merge">I need to abort the merge</a></li>
+</ul>
+</li>
+<li><a href="#i-need-to-update-the-parent-commit-of-my-branch">I need to update the parent commit of my branch</a></li>
+<li><a href="#check-if-all-commits-on-a-branch-are-merged">Check if all commits on a branch are merged</a></li>
+<li><a href="#possible-issues-with-interactive-rebases">Possible issues with interactive rebases</a><ul>
+<li><a href="#the-rebase-editing-screen-says-noop">The rebase editing screen says 'noop'</a></li>
+<li><a href="#there-were-conflicts">There were conflicts</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li><a href="#stash">Stash</a><ul>
+<li><a href="#stash-all-edits">Stash all edits</a></li>
+<li><a href="#stash-specific-files">Stash specific files</a></li>
+<li><a href="#stash-with-message">Stash with message</a></li>
+<li><a href="#apply-a-specific-stash-from-list">Apply a specific stash from list</a></li>
+<li><a href="#stash-while-keeping-unstaged-edits">Stash while keeping unstaged edits</a></li>
+</ul>
+</li>
+<li><a href="#finding">Finding</a><ul>
+<li><a href="#i-want-to-find-a-string-in-any-commit">I want to find a string in any commit</a></li>
+<li><a href="#i-want-to-find-by-authorcommitter">I want to find by author/committer</a></li>
+<li><a href="#i-want-to-list-commits-containing-specific-files">I want to list commits containing specific files</a></li>
+<li><a href="#i-want-to-view-the-commit-history-for-a-specific-function">I want to view the commit history for a specific function</a></li>
+<li><a href="#find-a-tag-where-a-commit-is-referenced">Find a tag where a commit is referenced</a></li>
+</ul>
+</li>
+<li><a href="#submodules">Submodules</a><ul>
+<li><a href="#clone-all-submodules">Clone all submodules</a></li>
+<li><a href="#remove-a-submodule">Remove a submodule</a></li>
+</ul>
+</li>
+<li><a href="#miscellaneous-objects">Miscellaneous Objects</a><ul>
+<li><a href="#copy-a-folder-or-file-from-one-branch-to-another">Copy a folder or file from one branch to another</a></li>
+<li><a href="#restore-a-deleted-file">Restore a deleted file</a></li>
+<li><a href="#delete-tag">Delete tag</a></li>
+<li><a href="#recover-a-deleted-tag">Recover a deleted tag</a></li>
+<li><a href="#deleted-patch">Deleted Patch</a></li>
+<li><a href="#exporting-a-repository-as-a-zip-file">Exporting a repository as a Zip file</a></li>
+<li><a href="#push-a-branch-and-a-tag-that-have-the-same-name">Push a branch and a tag that have the same name</a></li>
+</ul>
+</li>
+<li><a href="#tracking-files">Tracking Files</a><ul>
+<li><a href="#i-want-to-change-a-file-names-capitalization-without-changing-the-contents-of-the-file">I want to change a file name's capitalization, without changing the contents of the file</a></li>
+<li><a href="#i-want-to-overwrite-local-files-when-doing-a-git-pull">I want to overwrite local files when doing a git pull</a></li>
+<li><a href="#i-want-to-remove-a-file-from-git-but-keep-the-file">I want to remove a file from Git but keep the file</a></li>
+<li><a href="#i-want-to-revert-a-file-to-a-specific-revision">I want to revert a file to a specific revision</a></li>
+<li><a href="#i-want-to-list-changes-of-a-specific-file-between-commits-or-branches">I want to list changes of a specific file between commits or branches</a></li>
+<li><a href="#i-want-git-to-ignore-changes-to-a-specific-file">I want Git to ignore changes to a specific file</a></li>
+</ul>
+</li>
+<li><a href="#debugging-with-git">Debugging with Git</a></li>
+<li><a href="#configuration">Configuration</a><ul>
+<li><a href="#i-want-to-add-aliases-for-some-git-commands">I want to add aliases for some Git commands</a></li>
+<li><a href="#i-want-to-add-an-empty-directory-to-my-repository">I want to add an empty directory to my repository</a></li>
+<li><a href="#i-want-to-cache-a-username-and-password-for-a-repository">I want to cache a username and password for a repository</a></li>
+<li><a href="#i-want-to-make-git-ignore-permissions-and-filemode-changes">I want to make Git ignore permissions and filemode changes</a></li>
+<li><a href="#i-want-to-set-a-global-user">I want to set a global user</a></li>
+</ul>
+</li>
+<li><a href="#ive-no-idea-what-i-did-wrong">I've no idea what I did wrong</a></li>
+<li><a href="#git-shortcuts">Git Shortcuts</a><ul>
+<li><a href="#git-bash">Git Bash</a></li>
+<li><a href="#powershell-on-windows">PowerShell on Windows</a></li>
+<li><a href="#other-resources">Other Resources</a></li>
+</ul>
+</li>
+<li><a href="#books">Books</a></li>
+<li><a href="#tutorials">Tutorials</a></li>
+<li><a href="#scripts-and-tools">Scripts and Tools</a></li>
+<li><a href="#gui-clients">GUI Clients</a></li>
+</ul>
+
+
+<h2 class="atx" id="repositories">Repositories</h2>
+<h3 class="atx" id="i-want-to-start-a-local-repository">I want to start a local repository</h3>
+<p>To initialize an existing directory as a Git repository:</p>
+<pre><code class="fenced-code-block language-sh">(my-folder) $ git init</code></pre>
+<h3 class="atx" id="i-want-to-clone-a-remote-repository">I want to clone a remote repository</h3>
+<p>To clone (copy) a remote repository, copy the URL for the repository, and run:</p>
+<pre><code class="fenced-code-block language-sh">$ git clone [url]</code></pre>
+<p>This will save it to a folder named the same as the remote repository's. Make sure you have a connection to the remote server you are cloning from (for most purposes this means making sure you are connected to the internet).</p>
+<p>To clone it into a folder with a different name than the default repository name:</p>
+<pre><code class="fenced-code-block language-sh">$ git clone [url] name-of-new-folder</code></pre>
+<h3 class="atx" id="i-set-the-wrong-remote-repository">I set the wrong remote repository</h3>
+<p>There are a few possible problems here:</p>
+<p>If you cloned the wrong repository, simply delete the directory created after running <code>git clone</code> and clone the correct repository.</p>
+<p>If you set the wrong repository as the origin of an existing local repository, change the URL of your origin by running:</p>
+<pre><code class="fenced-code-block language-sh">$ git remote set-url origin [url of the actual repo]</code></pre>
+<p>For more, see <a href="https://stackoverflow.com/questions/2432764/how-to-change-the-uri-url-for-a-remote-git-repository#2432799">this StackOverflow topic</a>.</p>
+<h3 class="atx" id="i-want-to-add-code-to-someone-elseand39s-repository">I want to add code to someone else's repository</h3>
+<p>Git is distributed, so Git itself is happy to move commits between repositories — you can hand them around as patches or bundles with no server involved at all. What stops you is write access: shared repositories usually live on a host like GitHub, which is not the same as Git, but rather a hosted service for Git repositories, and you can only push to one if the owner has given you access. So you suggest code instead, using patches, or, on GitHub, forks and pull requests.</p>
+<p>First, a bit about forking. A fork is a copy of a repository. It is not a git operation, but is a common action on GitHub, Bitbucket, GitLab — or anywhere people host Git repositories. You can fork a repository through the hosted UI.</p>
+<h4 class="atx" id="suggesting-code-via-pull-requests">Suggesting code via pull requests</h4>
+<p>After you've forked a repository, you normally need to clone the repository to your machine. You can do some small edits on GitHub, for instance, without cloning, but this isn't a github-flight-rules list, so let's go with how to do this locally.</p>
+<pre><code class="fenced-code-block language-sh"># if you are using ssh
+$ git clone git@github.com:k88hudson/git-flight-rules.git
+
+# if you are using https
+$ git clone https://github.com/k88hudson/git-flight-rules.git</code></pre>
+<p>If you <code>cd</code> into the resulting directory, and type <code>git remote</code>, you'll see a list of the remotes. Normally there will be one remote - <code>origin</code> - which will point to <code>k88hudson/git-flight-rules</code>. In this case, we also want a remote that will point to your fork.</p>
+<p>First, to follow a Git convention, we normally use the remote name <code>origin</code> for your own repository and <code>upstream</code> for whatever you've forked. So, rename the <code>origin</code> remote to <code>upstream</code></p>
+<pre><code class="fenced-code-block language-sh">$ git remote rename origin upstream</code></pre>
+<p>You can also do this using <code>git remote set-url</code>, but it takes longer and is more steps.</p>
+<p>Then, set up a new remote that points to your project.</p>
+<pre><code class="fenced-code-block language-sh">$ git remote add origin git@github.com:YourName/git-flight-rules.git</code></pre>
+<p>Note that now you have two remotes.</p>
+<ul>
+<li><code>origin</code> references your own repository.</li>
+<li><code>upstream</code> references the original one.</li>
+</ul>
+<p>From origin, you can read and write. From upstream, you can only read.</p>
+<p>When you've finished making whatever changes you like, push your changes (normally in a branch) to the remote named <code>origin</code>. If you're on a branch, you could use <code>--set-upstream</code> to avoid specifying the remote tracking branch on every future push using this branch. For instance:</p>
+<pre><code class="fenced-code-block language-sh">$ (feature/my-feature) git push --set-upstream origin feature/my-feature</code></pre>
+<p>There is no way to suggest a pull request using the CLI using Git (although there are tools, like <a href="https://github.com/github/hub">hub</a>, which will do this for you). So, if you're ready to make a pull request, go to your GitHub (or another Git host) and create a new pull request. Note that your host automatically links the original and forked repositories.</p>
+<p>After all of this, do not forget to respond to any code review feedback.</p>
+<h4 class="atx" id="suggesting-code-via-patches">Suggesting code via patches</h4>
+<p>Another approach to suggesting code changes that doesn't rely on third party sites such as Github is to use <code>git format-patch</code>.</p>
+<p><code>format-patch</code> creates a .patch file for one or more commits. This file is essentially a list of changes that looks similar to the commit diffs you can view on Github.</p>
+<p>A patch can be viewed and even edited by the recipient and applied using <code>git am</code>.</p>
+<p>For example, to create a patch based on the previous commit you would run <code>git format-patch HEAD^</code> which would create a .patch file called something like 0001-My-Commit-Message.patch.</p>
+<p>To apply this patch file to your repository you would run <code>git am ./0001-My-Commit-Message.patch</code>.</p>
+<p>Patches can also be sent via email using the <code>git send-email</code> command. For information on usage and configuration see: <a href="https://git-send-email.io">https://git-send-email.io</a></p>
+<h4 class="atx" id="i-need-to-update-my-fork-with-latest-updates-from-the-original-repository">I need to update my fork with latest updates from the original repository</h4>
+<p>After a while, the <code>upstream</code> repository may have been updated, and these updates need to be pulled into your <code>origin</code> repo. Remember that like you, other people are contributing too. Suppose that you are in your own feature branch and you need to update it with the original repository updates.</p>
+<p>You probably have set up a remote that points to the original project. If not, do this now. Generally we use <code>upstream</code> as a remote name:</p>
+<pre><code class="fenced-code-block language-sh">$ (main) git remote add upstream &lt;link-to-original-repository&gt;
+# $ (main) git remote add upstream git@github.com:k88hudson/git-flight-rules.git</code></pre>
+<p>Now you can fetch from upstream and get the latest updates.</p>
+<pre><code class="fenced-code-block language-sh">$ (main) git fetch upstream
+$ (main) git merge upstream/main
+
+# or using a single command
+$ (main) git pull upstream main</code></pre>
+<h2 class="atx" id="editing-commits">Editing Commits</h2>
+<p><a name="diff-last"></a></p>
+<h3 class="atx" id="what-did-i-just-commit">What did I just commit?</h3>
+<p>Let's say that you just blindly committed changes with <code>git commit -a</code> and you're not sure what the actual content of the commit you just made was. You can show the latest commit on your current HEAD with:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git show</code></pre>
+<p>Or</p>
+<pre><code class="fenced-code-block language-sh">$ git log -n1 -p</code></pre>
+<p>If you want to see a file at a specific commit, you can also do this (where <code>&lt;commitid&gt;</code> is the commit you're interested in):</p>
+<pre><code class="fenced-code-block language-sh">$ git show &lt;commitid&gt;:filename</code></pre>
+<p><a name="wrong-thing-in-commit-message"></a></p>
+<h3 class="atx" id="i-wrote-the-wrong-thing-in-a-commit-message">I wrote the wrong thing in a commit message</h3>
+<p>If you wrote the wrong thing and the commit has not yet been pushed, you can do the following to change the commit message without changing the changes in the commit:</p>
+<pre><code class="fenced-code-block language-sh">$ git commit --amend --only</code></pre>
+<p>This will open your default text editor, where you can edit the message. On the other hand, you can do this all in one command:</p>
+<pre><code class="fenced-code-block language-sh">$ git commit --amend --only -m 'xxxxxxx'</code></pre>
+<p>If you have already pushed the message, you can amend the commit and force push, but this is not recommended.</p>
+<p><a name="commit-wrong-author"></a></p>
+<h3 class="atx" id="i-committed-with-the-wrong-name-and-email-configured">I committed with the wrong name and email configured</h3>
+<p>If it's a single commit, amend it</p>
+<pre><code class="fenced-code-block language-sh">$ git commit --amend --no-edit --author "New Authorname &lt;authoremail@mydomain.com&gt;"</code></pre>
+<p>An alternative is to correctly configure your author settings in <code>git config --global author.(name|email)</code> and then use</p>
+<pre><code class="fenced-code-block language-sh">$ git commit --amend --reset-author --no-edit</code></pre>
+<p>If you need to change for multiple commits, you can use</p>
+<pre><code class="fenced-code-block language-sh">$ git -c rebase.instructionFormat='%s%nexec GIT_COMMITTER_DATE="%cD" GIT_AUTHOR_DATE="%aD" git commit --amend --no-edit --reset-author' rebase -r &lt;commit&gt;</code></pre>
+<p><code>&lt;commit&gt;</code> is a commit before all your bad commits. If you need to change all of history in the current branch including the root of the branch, put <code>--root</code> there instead.</p>
+<p>If you need to change all of history, see the man page for <code>git filter-branch</code>.</p>
+<p>Note this will change the history and a force push is required.</p>
+<h3 class="atx" id="i-want-to-remove-a-file-from-the-previous-commit">I want to remove a file from the previous commit</h3>
+<p>In order to remove changes for a file from the previous commit, do the following:</p>
+<pre><code class="fenced-code-block language-sh">$ git checkout HEAD^ myfile
+$ git add myfile
+$ git commit --amend --no-edit</code></pre>
+<p>That throws the change away entirely. If you want to drop it from the commit but keep it in your working tree, reset the file instead:</p>
+<pre><code class="fenced-code-block language-sh">$ git reset HEAD^ myfile
+$ git commit --amend --no-edit</code></pre>
+<p>In case the file was newly added to the commit and you want to remove it (from Git alone), do:</p>
+<pre><code class="fenced-code-block language-sh">$ git rm --cached myfile
+$ git commit --amend --no-edit</code></pre>
+<p>This is particularly useful when you have an open patch and you have committed an unnecessary file, and need to force push to update the patch on a remote. The <code>--no-edit</code> option is used to keep the existing commit message.</p>
+<p><a name="move-change-to-new-commit"></a></p>
+<h3 class="atx" id="i-want-to-move-a-change-from-one-commit-to-another">I want to move a change from one commit to another</h3>
+<p>If you've made a commit that includes changes that would fit better in another commit, you can move the changes to the other commit using an interactive rebase. This comes from <a href="https://stackoverflow.com/a/54985304/2491502">stackoverflow</a>.</p>
+<p>For example, you have three commits (a, b, c). On b, you've changes file1 and file2 and you want to move the change on file1 from commit b to commit a.</p>
+<p>First, rebase interactively:</p>
+<pre><code class="fenced-code-block language-sh">$ git rebase -i HEAD~3</code></pre>
+<p>This will open an editor with the following:</p>
+<pre><code class="fenced-code-block language-sh">pick a
+pick b
+pick c</code></pre>
+<p>Change the lines with a and b to edit:</p>
+<pre><code class="fenced-code-block language-sh">edit a
+edit b
+pick c</code></pre>
+<p>Save and close the editor. This will bring you to commit b. Now, reset the file1 changes:</p>
+<pre><code class="fenced-code-block language-sh">$ git reset HEAD~1 file1</code></pre>
+<p>This will unstage the changes in file1. Now, stash those changes and continue the rebase:</p>
+<pre><code class="fenced-code-block language-sh">$ git stash
+$ git rebase --continue</code></pre>
+<p>Now you will be editing commit a. Unstash the changes then add them to the current commit and continue the rebase:</p>
+<pre><code class="fenced-code-block language-sh">$ git stash pop
+$ git add file1
+$ git commit --amend --no-edit
+$ git rebase --continue</code></pre>
+<p>Now your rebase is complete, with the changes from b on a. If you wanted to move the changes from b to c, you would have to do two rebases since c comes before b: one to get the changes out of b, then another to edit c and add the stashed changes.</p>
+<p><a name="delete-pushed-commit"></a></p>
+<h3 class="atx" id="i-want-to-delete-or-remove-my-last-commit">I want to delete or remove my last commit</h3>
+<p>If you need to delete pushed commits, you can use the following. However, it will irreversibly change your history, and mess up the history of anyone else who had already pulled from the repository. In short, if you're not sure, you should never do this, ever.</p>
+<pre><code class="fenced-code-block language-sh">$ git reset HEAD^ --hard
+$ git push --force-with-lease [remote] [branch]</code></pre>
+<p>If you haven't pushed, to reset Git to the state it was in before you made your last commit (while keeping your staged changes):</p>
+<pre><code class="fenced-code-block">(my-branch)$ git reset --soft HEAD^</code></pre>
+<p>This only works if you haven't pushed. If you have pushed, the only truly safe thing to do is <code>git revert SHAofBadCommit</code>. That will create a new commit that undoes all the previous commit's changes. Or, if the branch you pushed to is rebase-safe (ie. other devs aren't expected to pull from it), you can just use <code>git push --force-with-lease</code>. For more, see <a href="#deleteremove-last-pushed-commit">the above section</a>.</p>
+<p><a name="delete-any-commit"></a></p>
+<h3 class="atx" id="deleteremove-arbitrary-commit">Delete/remove arbitrary commit</h3>
+<p>The same warning applies as above. Never do this if possible.</p>
+<pre><code class="fenced-code-block language-sh">$ git rebase --onto SHA1_OF_BAD_COMMIT^ SHA1_OF_BAD_COMMIT
+$ git push --force-with-lease [remote] [branch]</code></pre>
+<p>Or do an <a href="#interactive-rebase">interactive rebase</a> and remove the line(s) corresponding to commit(s) you want to see removed.</p>
+<p><a name="force-push"></a></p>
+<h3 class="atx" id="i-tried-to-push-my-amended-commit-to-a-remote-but-i-got-an-error-message">I tried to push my amended commit to a remote, but I got an error message</h3>
+<pre><code class="fenced-code-block language-sh">To https://github.com/yourusername/repo.git
+! [rejected]        mybranch -&gt; mybranch (non-fast-forward)
+error: failed to push some refs to 'https://github.com/tanay1337/webmaker.org.git'
+hint: Updates were rejected because the tip of your current branch is behind
+hint: its remote counterpart. Integrate the remote changes (e.g.
+hint: 'git pull ...') before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.</code></pre>
+<p>Note that, as with rebasing (see below), amending <strong>replaces the old commit with a new one</strong>, so you must force push (<code>--force-with-lease</code>) your changes if you have already pushed the pre-amended commit to your remote. Be careful when you do this – <em>always</em> make sure you specify a branch!</p>
+<pre><code class="fenced-code-block language-sh">(my-branch)$ git push origin mybranch --force-with-lease</code></pre>
+<p>In general, <strong>avoid force pushing</strong>. It is best to create and push a new commit rather than force-pushing the amended commit as it will cause conflicts in the source history for any other developer who has interacted with the branch in question or any child branches. <code>--force-with-lease</code> will still fail, if someone else was also working on the same branch as you, and your push would overwrite those changes.</p>
+<p>If you are <em>absolutely</em> sure that nobody is working on the same branch or you want to update the tip of the branch <em>unconditionally</em>, you can use <code>--force</code> (<code>-f</code>), but this should be avoided in general.</p>
+<p><a name="undo-git-reset-hard"></a></p>
+<h3 class="atx" id="i-accidentally-did-a-hard-reset-and-i-want-my-changes-back">I accidentally did a hard reset, and I want my changes back</h3>
+<p>If you accidentally do <code>git reset --hard</code>, you can normally still get your commit back, as git keeps a log of everything for a few days.</p>
+<p>Note: This is only valid if your work is backed up, i.e., either committed or stashed. <code>git reset --hard</code> <em>will remove</em> uncommitted modifications, so use it with caution. (A safer option is <code>git reset --keep</code>.)</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git reflog</code></pre>
+<p>You'll see a list of your past commits, and a commit for the reset. Choose the SHA of the commit you want to return to, and reset again:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git reset --hard SHA1234</code></pre>
+<p>And you should be good to go.</p>
+<p><a name="undo-a-commit-merge"></a></p>
+<h3 class="atx" id="i-accidentally-committed-and-pushed-a-merge">I accidentally committed and pushed a merge</h3>
+<p>If you accidentally merged a feature branch to the main development branch before it was ready to be merged, you can still undo the merge. But there's a catch: A merge commit has more than one parent (usually two).</p>
+<p>The command to use</p>
+<pre><code class="fenced-code-block language-sh">(feature-branch)$ git revert -m 1 &lt;commit&gt;</code></pre>
+<p>where the -m 1 option says to select parent number 1 (the branch into which the merge was made) as the parent to revert to.</p>
+<p>Note: the parent number is not a commit identifier. Rather, a merge commit has a line <code>Merge: 8e2ce2d 86ac2e7</code>. The parent number is the 1-based index of the desired parent on this line, the first identifier is number 1, the second is number 2, and so on.</p>
+<p><a name="undo-sensitive-commit-push"></a></p>
+<h3 class="atx" id="i-accidentally-committed-and-pushed-files-containing-sensitive-data">I accidentally committed and pushed files containing sensitive data</h3>
+<p>If you accidentally pushed files containing sensitive, or private data (passwords, keys, etc.), you can amend the previous commit. Keep in mind that once you have pushed a commit, you should consider any data it contains to be compromised. These steps can remove the sensitive data from your public repo or your local copy, but you <strong>cannot</strong> remove the sensitive data from other people's pulled copies. If you committed a password, <strong>change it immediately</strong>. If you committed a key, <strong>re-generate it immediately</strong>. Amending the pushed commit is not enough, since anyone could have pulled the original commit containing your sensitive data in the meantime.</p>
+<p>If you edit the file and remove the sensitive data, then run</p>
+<pre><code class="fenced-code-block language-sh">(feature-branch)$ git add edited_file
+(feature-branch)$ git commit --amend --no-edit
+(feature-branch)$ git push --force-with-lease origin [branch]</code></pre>
+<p>If you want to remove an entire file (but keep it locally), then run</p>
+<pre><code class="fenced-code-block language-sh">(feature-branch)$ git rm --cached sensitive_file
+echo sensitive_file &gt;&gt; .gitignore
+(feature-branch)$ git add .gitignore
+(feature-branch)$ git commit --amend --no-edit
+(feature-branch)$ git push --force-with-lease origin [branch]</code></pre>
+<p>Alternatively store your sensitive data in local environment variables.</p>
+<p>If you want to completely remove an entire file (and not keep it locally), then run</p>
+<pre><code class="fenced-code-block language-sh">(feature-branch)$ git rm sensitive_file
+(feature-branch)$ git commit --amend --no-edit
+(feature-branch)$ git push --force-with-lease origin [branch]</code></pre>
+<p>If you have made other commits in the meantime (i.e. the sensitive data is in a commit before the previous commit), you will have to rebase.</p>
+<p><a name="remove-large-file-in-repo-history"></a></p>
+<h3 class="atx" id="i-want-to-remove-a-large-file-from-ever-existing-in-repo-history">I want to remove a large file from ever existing in repo history</h3>
+<p>If the file you want to delete is secret or sensitive, instead see <a href="#undo-sensitive-commit-push">how to remove sensitive files</a>.</p>
+<p>Even if you delete a large or unwanted file in a recent commit, it still exists in git history, in your repo's <code>.git</code> folder, and will make <code>git clone</code> download unneeded files.</p>
+<p>The actions in this part of the guide will require a force push, and rewrite large sections of repo history, so if you are working with remote collaborators, check first that any local work of theirs is pushed.</p>
+<p>There are two options for rewriting history, the built-in <code>git-filter-branch</code> or <a href="https://rtyley.github.io/bfg-repo-cleaner/"><code>bfg-repo-cleaner</code></a>. <code>bfg</code> is significantly cleaner and more performant, but it is a third-party download and requires java. We will describe both alternatives. The final step is to force push your changes, which requires special consideration on top of a regular force push, given that a great deal of repo history will have been permanently changed.</p>
+<h4 class="atx" id="recommended-technique-use-third-party-bfg">Recommended Technique: Use third-party bfg</h4>
+<p>Using bfg-repo-cleaner requires java. Download the bfg jar from the link <a href="https://rtyley.github.io/bfg-repo-cleaner/">here</a>. Our examples will use <code>bfg.jar</code>, but your download may have a version number, e.g. <code>bfg-1.13.0.jar</code>.</p>
+<p>To delete a specific file.</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git rm path/to/filetoremove
+(main)$ git commit -m "Commit removing filetoremove"
+(main)$ java -jar ~/Downloads/bfg.jar --delete-files filetoremove</code></pre>
+<p>Note that in bfg you must use the plain file name even if it is in a subdirectory.</p>
+<p>You can also delete a file by pattern, e.g.:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git rm *.jpg
+(main)$ git commit -m "Commit removing *.jpg"
+(main)$ java -jar ~/Downloads/bfg.jar --delete-files *.jpg</code></pre>
+<p>With bfg, the files that exist on your latest commit will not be affected. For example, if you had several large .tga files in your repo, and then in an earlier commit, you deleted a subset of them, this call does not touch files present in the latest commit</p>
+<p>Note, if you renamed a file as part of a commit, e.g. if it started as <code>LargeFileFirstName.mp4</code> and a commit changed it to <code>LargeFileSecondName.mp4</code>, running <code>java -jar ~/Downloads/bfg.jar --delete-files LargeFileSecondName.mp4</code> will not remove it from git history. Either run the <code>--delete-files</code> command with both filenames, or with a matching pattern.</p>
+<h4 class="atx" id="built-in-technique-use-git-filter-branch">Built-in Technique: Use git-filter-branch</h4>
+<p><code>git-filter-branch</code> is more cumbersome and has less features, but you may use it if you cannot install or run <code>bfg</code>.</p>
+<p>In the below, replace <code>filepattern</code> may be a specific name or pattern, e.g. <code>*.jpg</code>. This will remove files matching the pattern from all history and branches.</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git filter-branch --force --index-filter 'git rm --cached --ignore-unmatch filepattern' --prune-empty --tag-name-filter cat -- --all</code></pre>
+<p>Behind-the-scenes explanation:</p>
+<p><code>--tag-name-filter cat</code> is a cumbersome, but simplest, way to apply the original tags to the new commits, using the command cat.</p>
+<p><code>--prune-empty</code> removes any now-empty commits.</p>
+<h4 class="atx" id="final-step-pushing-your-changed-repo-history">Final Step: Pushing your changed repo history</h4>
+<p>Once you have removed your desired files, test carefully that you haven't broken anything in your repo - if you have, it is easiest to re-clone your repo to start over.
+To finish, optionally use git garbage collection to minimize your local .git folder size, and then force push.</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git reflog expire --expire=now --all &amp;&amp; git gc --prune=now --aggressive
+(main)$ git push origin --force --tags</code></pre>
+<p>Since you just rewrote the entire git repo history, the <code>git push</code> operation may be too large, and return the error <code>“The remote end hung up unexpectedly”</code>. If this happens, you can try increasing the git post buffer:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git config http.postBuffer 524288000
+(main)$ git push --force</code></pre>
+<p>If this does not work, you will need to manually push the repo history in chunks of commits. In the command below, try increasing <code>&lt;number&gt;</code> until the push operation succeeds.</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git push -u origin HEAD~&lt;number&gt;:refs/head/main --force</code></pre>
+<p>Once the push operation succeeds the first time, decrease <code>&lt;number&gt;</code> gradually until a conventional <code>git push</code> succeeds.</p>
+<p><a name="change-content-of-commit-not-my-last"></a></p>
+<h3 class="atx" id="i-need-to-change-the-content-of-a-commit-which-is-not-my-last">I need to change the content of a commit which is not my last</h3>
+<p>Consider you created some (e.g. three) commits and later realize you missed doing something that belongs contextually into the first of those commits. This bothers you, because if you'd create a new commit containing those changes, you'd have a clean code base, but your commits weren't atomic (i.e. changes that belonged to each other weren't in the same commit). In such a situation you may want to change the commit where these changes belong to, include them and have the following commits unaltered. In such a case, <code>git rebase</code> might save you.</p>
+<p>Consider a situation where you want to change the third last commit you made.</p>
+<pre><code class="fenced-code-block language-sh">(your-branch)$ git rebase -i HEAD~4</code></pre>
+<p>gets you into interactive rebase mode, which allows you to edit any of your last three commits. A text editor pops up, showing you something like</p>
+<pre><code class="fenced-code-block language-sh">pick 9e1d264 The third last commit
+pick 4b6e19a The second to last commit
+pick f4037ec The last commit</code></pre>
+<p>which you change into</p>
+<pre><code class="fenced-code-block language-sh">edit 9e1d264 The third last commit
+pick 4b6e19a The second to last commit
+pick f4037ec The last commit</code></pre>
+<p>This tells rebase that you want to edit your third last commit and keep the other two unaltered. Then you'll save (and close) the editor. Git will then start to rebase. It stops on the commit you want to alter, giving you the chance to edit that commit. Now you can apply the changes which you missed applying when you initially committed that commit. You do so by editing and staging them. Afterwards you'll run</p>
+<pre><code class="fenced-code-block language-sh">(your-branch)$ git commit --amend</code></pre>
+<p>which tells Git to recreate the commit. Also, Git will ask you to write a new commit message, using the original commit message as a starting point. Having done that, the hard part is solved.</p>
+<pre><code class="fenced-code-block language-sh">(your-branch)$ git rebase --continue</code></pre>
+<p>will do the rest of the work for you.</p>
+<h2 class="atx" id="staging">Staging</h2>
+<p><a name="stage-tracked-files-and-leave-untracked-files"></a></p>
+<h3 class="atx" id="i-want-to-stage-all-tracked-files-and-leave-untracked-files">I want to stage all tracked files and leave untracked files</h3>
+<pre><code class="fenced-code-block language-sh">$ git add -u</code></pre>
+<h4 class="atx" id="to-stage-part-of-tracked-files">To stage part of tracked files</h4>
+<pre><code class="fenced-code-block language-sh"># to stage files with ext .txt
+$ git add -u *.txt
+
+# to stage all files inside directory src
+$ git add -u src/</code></pre>
+<h3 class="atx" id="i-want-to-stage-all-untracked-files-and-leave-tracked-files">I want to stage all untracked files and leave tracked files</h3>
+<pre><code class="fenced-code-block language-sh">$ git stash
+$ git add .
+$ git stash pop</code></pre>
+<p>Note that files are tracked once they're staged.</p>
+<p>If you already have some changes staged, and you want to keep them staged, replace the last command with</p>
+<pre><code class="fenced-code-block language-sh">$ git stash pop --index</code></pre>
+<p><a name="add-staged-changes-to-previous-commit"></a></p>
+<h3 class="atx" id="i-need-to-add-staged-changes-to-the-previous-commit">I need to add staged changes to the previous commit</h3>
+<pre><code class="fenced-code-block language-sh">(my-branch*)$ git commit --amend</code></pre>
+<p>If you already know you don't want to change the commit message, you can tell git to reuse the commit message:</p>
+<pre><code class="fenced-code-block language-sh">(my-branch*)$ git commit --amend -C HEAD</code></pre>
+<p><a name="commit-partial-new-file"></a></p>
+<h3 class="atx" id="i-want-to-stage-part-of-a-new-file-but-not-the-whole-file">I want to stage part of a new file, but not the whole file</h3>
+<p>Normally, if you want to stage part of a file, you run this:</p>
+<pre><code class="fenced-code-block language-sh">$ git add --patch filename.x</code></pre>
+<p><code>-p</code> will work for short. This will open interactive mode. You would be able to use the <code>s</code> option to split the commit - however, if the file is new, you will not have this option. To add a new file, do this:</p>
+<pre><code class="fenced-code-block language-sh">$ git add -N filename.x</code></pre>
+<p>Then, you will need to use the <code>e</code> option to manually choose which lines to add. Running <code>git diff --cached</code> or
+<code>git diff --staged</code> will show you which lines you have staged compared to which are still saved locally.</p>
+<p><a name="stage-in-two-commits"></a></p>
+<h3 class="atx" id="i-want-to-add-changes-in-one-file-to-two-different-commits">I want to add changes in one file to two different commits</h3>
+<p><code>git add</code> will add the entire file to a commit. <code>git add -p</code> will allow to interactively select which changes you want to add.</p>
+<p><a name="selective-unstage-edits"></a></p>
+<h3 class="atx" id="i-staged-too-many-edits-and-i-want-to-break-them-out-into-a-separate-commit">I staged too many edits, and I want to break them out into a separate commit</h3>
+<p><code>git reset -p</code> will open a patch mode reset dialog.  This is similar to <code>git add -p</code>, except that selecting "yes" will unstage the change, removing it from the upcoming commit.</p>
+<p><a name="unstaging-edits-and-staging-the-unstaged"></a></p>
+<h3 class="atx" id="i-want-to-stage-my-unstaged-edits-and-unstage-my-staged-edits">I want to stage my unstaged edits, and unstage my staged edits</h3>
+<p>In many cases, you should unstage all of your staged files and then pick the file you want and commit it. However, if you want to switch the staged and unstaged edits, you can create a temporary commit to store your staged files, stage your unstaged files and then stash them. Then, reset the temporary commit and pop your stash.</p>
+<pre><code class="fenced-code-block language-sh">$ git commit -m "WIP"
+$ git add . # This will also add untracked files.
+$ git stash
+$ git reset HEAD^
+$ git stash pop --index 0</code></pre>
+<p>NOTE 1: The reason to use <code>pop</code> here is want to keep idempotent as much as possible.
+NOTE 2: Your staged files will be marked as unstaged if you don't use the <code>--index</code> flag. (<a href="https://stackoverflow.com/questions/31595873/git-stash-with-staged-files-does-stash-convert-staged-files-to-unstaged?answertab=active#tab-top">This link</a> explains why.)</p>
+<p><a name="unstage-specific-staged-file"></a></p>
+<h3 class="atx" id="i-want-to-unstage-a-specific-staged-file">I want to unstage a specific staged file</h3>
+<p>Sometimes we have one or more files that accidentally ended up being staged, and these files have not been committed before. To unstage them:</p>
+<pre><code class="fenced-code-block language-sh">$ git reset -- &lt;filename&gt;</code></pre>
+<p>This results in unstaging the file and make it look like it's untracked.</p>
+<p><a name="i-want-to-choose-which-entire-files-to-stage"></a></p>
+<h3 class="atx" id="i-want-to-choose-which-entire-files-to-stage">I want to choose which entire files to stage</h3>
+<p>One way to do this is to use <code>git add -p</code>, and then <code>a</code> to select the whole file:</p>
+<pre><code class="fenced-code-block language-sh">$ git add -p
+# select `a` for the prompt.</code></pre>
+<p>However, another way to do this interactively is to use <code>fzf</code>.</p>
+<pre><code class="fenced-code-block language-sh">$ git diff --name-only | fzf -m | xargs git add</code></pre>
+<p>This will present a fuzzy-matched list of files to add, which you can select with <code>tab</code>.</p>
+<p>To save this as a permanent config, it may help to include a prompt:</p>
+<pre><code class="fenced-code-block language-sh">$ git config --global alias.af '!{ git diff --name-only; git ls-files --others --exclude-standard; } | sort -u | fzf -m --prompt "Which files would you like to aad? Use tab to select files." | xargs git add'</code></pre>
+<h2 class="atx" id="discarding-changes">Discarding changes</h2>
+<p><a name="discard-local-uncommitted-changes"></a></p>
+<h3 class="atx" id="i-want-to-discard-my-local-uncommitted-changes-staged-and-unstaged">I want to discard my local uncommitted changes (staged and unstaged)</h3>
+<p>If you want to discard all your local staged and unstaged changes, you can do this:</p>
+<pre><code class="fenced-code-block language-sh">(my-branch)$ git reset --hard
+# or
+(main)$ git checkout -f</code></pre>
+<p>This will unstage all files you might have staged with <code>git add</code>:</p>
+<pre><code class="fenced-code-block language-sh">$ git reset</code></pre>
+<p>This will revert all local uncommitted changes (should be executed in repo root):</p>
+<pre><code class="fenced-code-block language-sh">$ git checkout .</code></pre>
+<p>You can also revert uncommitted changes to a particular file or directory:</p>
+<pre><code class="fenced-code-block language-sh">$ git checkout [some_dir|file.txt]</code></pre>
+<p>Yet another way to revert all uncommitted changes (longer to type, but works from any subdirectory):</p>
+<pre><code class="fenced-code-block language-sh">$ git reset --hard HEAD</code></pre>
+<p>This will remove all local untracked files, so only files tracked by Git remain:</p>
+<pre><code class="fenced-code-block language-sh">$ git clean -fd</code></pre>
+<p><code>-x</code> will also remove all ignored files.</p>
+<h3 class="atx" id="i-want-to-discard-specific-unstaged-changes">I want to discard specific unstaged changes</h3>
+<p>When you want to get rid of some, but not all changes in your working copy.</p>
+<p>Checkout undesired changes, keep good changes.</p>
+<pre><code class="fenced-code-block language-sh">$ git checkout -p
+# Answer y to all of the snippets you want to drop</code></pre>
+<p>Another strategy involves using <code>stash</code>. Stash all the good changes, reset working copy, and reapply good changes.</p>
+<pre><code class="fenced-code-block language-sh">$ git stash -p
+# Select all of the snippets you want to save
+$ git reset --hard
+$ git stash pop</code></pre>
+<p>Alternatively, stash your undesired changes, and then drop stash.</p>
+<pre><code class="fenced-code-block language-sh">$ git stash -p
+# Select all of the snippets you don't want to save
+$ git stash drop</code></pre>
+<h3 class="atx" id="i-want-to-discard-specific-unstaged-files">I want to discard specific unstaged files</h3>
+<p>When you want to get rid of one specific file in your working copy.</p>
+<pre><code class="fenced-code-block language-sh">$ git checkout myFile</code></pre>
+<p>Alternatively, to discard multiple files in your working copy, list them all.</p>
+<pre><code class="fenced-code-block language-sh">$ git checkout myFirstFile mySecondFile</code></pre>
+<h3 class="atx" id="i-want-to-discard-only-my-unstaged-local-changes">I want to discard only my unstaged local changes</h3>
+<p>When you want to get rid of all of your unstaged local uncommitted changes</p>
+<pre><code class="fenced-code-block language-sh">$ git checkout .</code></pre>
+<p><a name="discard-all-untracked-files"></a></p>
+<h3 class="atx" id="i-want-to-discard-all-of-my-untracked-files">I want to discard all of my untracked files</h3>
+<p>When you want to get rid of all of your untracked files</p>
+<pre><code class="fenced-code-block language-sh">$ git clean -f</code></pre>
+<h2 class="atx" id="branches">Branches</h2>
+<h3 class="atx" id="i-want-to-list-all-branches">I want to list all branches</h3>
+<p>List local branches</p>
+<pre><code class="fenced-code-block language-sh">$ git branch</code></pre>
+<p>List remote branches</p>
+<pre><code class="fenced-code-block language-sh">$ git branch -r</code></pre>
+<p>List all branches (both local and remote)</p>
+<pre><code class="fenced-code-block language-sh">$ git branch -a</code></pre>
+<p><a name="create-branch-from-commit"></a></p>
+<h3 class="atx" id="create-a-branch-from-a-commit">Create a branch from a commit</h3>
+<pre><code class="fenced-code-block language-sh">$ git checkout -b &lt;branch&gt; &lt;SHA1_OF_COMMIT&gt;</code></pre>
+<p><a name="pull-wrong-branch"></a></p>
+<h3 class="atx" id="i-pulled-frominto-the-wrong-branch">I pulled from/into the wrong branch</h3>
+<p>This is another chance to use <code>git reflog</code> to see where your HEAD pointed before the bad pull.</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git reflog
+ab7555f HEAD@{0}: pull origin wrong-branch: Fast-forward
+c5bc55a HEAD@{1}: checkout: checkout message goes here</code></pre>
+<p>Simply reset your branch back to the desired commit:</p>
+<pre><code class="fenced-code-block language-sh">$ git reset --hard c5bc55a</code></pre>
+<p>Done.</p>
+<p><a name="discard-local-commits"></a></p>
+<h3 class="atx" id="i-want-to-discard-local-commits-so-my-branch-is-the-same-as-one-on-the-server">I want to discard local commits so my branch is the same as one on the server</h3>
+<p>Confirm that you haven't pushed your changes to the server.</p>
+<p><code>git status</code> should show how many commits you are ahead of origin:</p>
+<pre><code class="fenced-code-block language-sh">(my-branch)$ git status
+# On branch my-branch
+# Your branch is ahead of 'origin/my-branch' by 2 commits.
+#   (use "git push" to publish your local commits)
+#</code></pre>
+<p>One way of resetting branch <code>my-branch</code> to match <code>origin/my-branch</code> (to have the same as what is on the remote) is to do this:</p>
+<pre><code class="fenced-code-block language-sh">(my-branch)$ git reset --hard origin/my-branch</code></pre>
+<p><a name="move-unstaged-edits-to-new-branch"></a></p>
+<h3 class="atx" id="i-want-to-move-my-unstaged-edits-to-a-new-branch">I want to move my unstaged edits to a new branch</h3>
+<pre><code class="fenced-code-block language-sh">$ git checkout -b my-branch</code></pre>
+<p><a name="move-unstaged-edits-to-old-branch"></a></p>
+<h3 class="atx" id="i-want-to-move-my-unstaged-edits-to-a-different-existing-branch">I want to move my unstaged edits to a different, existing branch</h3>
+<pre><code class="fenced-code-block language-sh">$ git stash
+$ git checkout my-branch
+$ git stash pop</code></pre>
+<p><a name="commit-wrong-branch"></a></p>
+<h3 class="atx" id="i-committed-to-main-instead-of-a-new-branch">I committed to main instead of a new branch</h3>
+<p>Create the new branch while remaining on main:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git branch my-branch</code></pre>
+<p>Reset the branch main to the previous commit:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git reset --hard HEAD^</code></pre>
+<p>This doesn't lose the commit — <code>git branch my-branch</code> above left it on <code>my-branch</code>, and only <code>main</code> is being rewound. Uncommitted work is a different matter: <code>git reset --hard</code> <em>will remove</em> uncommitted modifications, so commit or stash those first.</p>
+<p><code>HEAD^</code> is short for <code>HEAD^1</code>. This stands for the first parent of <code>HEAD</code>, similarly <code>HEAD^2</code> stands for the second parent of the commit (merges can have 2 parents).</p>
+<p>Note that <code>HEAD^2</code> is <strong>not</strong> the same as <code>HEAD~2</code> (see <a href="https://www.paulboxley.com/blog/2011/06/git-caret-and-tilde">this link</a> for more information).</p>
+<p>Alternatively, if you don't want to use <code>HEAD^</code>, find out what the commit hash you want to set your main branch to (<code>git log</code> should do the trick). Then reset to that hash. <code>git push</code> will make sure that this change is reflected on your remote.</p>
+<p>For example, if the hash of the commit that your main branch is supposed to be at is <code>a13b85e</code>:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git reset --hard a13b85e
+HEAD is now at a13b85e</code></pre>
+<p>Checkout the new branch to continue working:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git checkout my-branch</code></pre>
+<p><a name="keep-whole-file"></a></p>
+<h3 class="atx" id="i-want-to-keep-the-whole-file-from-another-ref-ish">I want to keep the whole file from another ref-ish</h3>
+<p>Say you have a working spike (see note), with hundreds of changes. Everything is working. Now, you commit into another branch to save that work:</p>
+<pre><code class="fenced-code-block language-sh">(solution)$ git add -A &amp;&amp; git commit -m "Adding all changes from this spike into one big commit."</code></pre>
+<p>When you want to put it into a branch (maybe feature, maybe <code>develop</code>), you're interested in keeping whole files. You want to split your big commit into smaller ones.</p>
+<p>Say you have:</p>
+<ul>
+<li>branch <code>solution</code>, with the solution to your spike. One ahead of <code>develop</code>.</li>
+<li>branch <code>develop</code>, where you want to add your changes.</li>
+</ul>
+<p>You can solve it bringing the contents to your branch:</p>
+<pre><code class="fenced-code-block language-sh">(develop)$ git checkout solution -- file1.txt</code></pre>
+<p>This will get the contents of that file in branch <code>solution</code> to your branch <code>develop</code>:</p>
+<pre><code class="fenced-code-block language-sh"># On branch develop
+# Your branch is up-to-date with 'origin/develop'.
+# Changes to be committed:
+#  (use "git reset HEAD &lt;file&gt;..." to unstage)
+#
+#        modified:   file1.txt</code></pre>
+<p>Then, commit as usual.</p>
+<p>Note: Spike solutions are made to analyze or solve the problem. These solutions are used for estimation and discarded once everyone gets clear visualization of the problem. ~ <a href="https://en.wikipedia.org/wiki/Extreme_programming_practices">Wikipedia</a>.</p>
+<p><a name="cherry-pick"></a></p>
+<h3 class="atx" id="i-made-several-commits-on-a-single-branch-that-should-be-on-different-branches">I made several commits on a single branch that should be on different branches</h3>
+<p>Say you are on your main branch. Running <code>git log</code>, you see you have made two commits:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git log
+
+commit e3851e817c451cc36f2e6f3049db528415e3c114
+Author: Alex Lee &lt;alexlee@example.com&gt;
+Date:   Tue Jul 22 15:39:27 2014 -0400
+
+    Bug #21 - Added CSRF protection
+
+commit 5ea51731d150f7ddc4a365437931cd8be3bf3131
+Author: Alex Lee &lt;alexlee@example.com&gt;
+Date:   Tue Jul 22 15:39:12 2014 -0400
+
+    Bug #14 - Fixed spacing on title
+
+commit a13b85e984171c6e2a1729bb061994525f626d14
+Author: Aki Rose &lt;akirose@example.com&gt;
+Date:   Tue Jul 21 01:12:48 2014 -0400
+
+    First commit</code></pre>
+<p>Let's take note of our commit hashes for each bug (<code>e3851e8</code> for #21, <code>5ea5173</code> for #14).</p>
+<p>First, let's reset our main branch to the correct commit (<code>a13b85e</code>):</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git reset --hard a13b85e
+HEAD is now at a13b85e</code></pre>
+<p>Now, we can create a fresh branch for our bug #21:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git checkout -b 21
+(21)$</code></pre>
+<p>Now, let's <em>cherry-pick</em> the commit for bug #21 on top of our branch. That means we will be applying that commit, and only that commit, directly on top of whatever our head is at.</p>
+<pre><code class="fenced-code-block language-sh">(21)$ git cherry-pick e3851e8</code></pre>
+<p>At this point, there is a possibility there might be conflicts. See the <a href="#merge-conflict"><strong>There were conflicts</strong></a> section in the <a href="#interactive-rebase">interactive rebasing section above</a> for how to resolve conflicts.</p>
+<p>Now let's create a new branch for bug #14, also based on main</p>
+<pre><code class="fenced-code-block language-sh">(21)$ git checkout main
+(main)$ git checkout -b 14
+(14)$</code></pre>
+<p>And finally, let's cherry-pick the commit for bug #14:</p>
+<pre><code class="fenced-code-block language-sh">(14)$ git cherry-pick 5ea5173</code></pre>
+<p><a name="delete-stale-local-branches"></a></p>
+<h3 class="atx" id="i-want-to-delete-local-branches-that-were-deleted-upstream">I want to delete local branches that were deleted upstream</h3>
+<p>Once you merge a pull request on GitHub, it gives you the option to delete the merged branch in your fork. If you aren't planning to keep working on the branch, it's cleaner to delete the local copies of the branch so you don't end up cluttering up your working checkout with a lot of stale branches.</p>
+<pre><code class="fenced-code-block language-sh">$ git fetch -p upstream</code></pre>
+<p>where, <code>upstream</code> is the remote you want to fetch from.</p>
+<p><a name="restore-a-deleted-branch"></a></p>
+<h3 class="atx" id="i-accidentally-deleted-my-branch">I accidentally deleted my branch</h3>
+<p>If you're regularly pushing to remote, you should be safe most of the time. But still sometimes you may end up deleting your branches. Let's say we create a branch and create a new file:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git checkout -b my-branch
+(my-branch)$ git branch
+(my-branch)$ touch foo.txt
+(my-branch)$ ls
+README.md foo.txt</code></pre>
+<p>Let's add it and commit.</p>
+<pre><code class="fenced-code-block language-sh">(my-branch)$ git add .
+(my-branch)$ git commit -m 'foo.txt added'
+(my-branch)$ foo.txt added
+ 1 files changed, 1 insertions(+)
+ create mode 100644 foo.txt
+(my-branch)$ git log
+
+commit 4e3cd85a670ced7cc17a2b5d8d3d809ac88d5012
+Author: siemiatj &lt;siemiatj@example.com&gt;
+Date:   Wed Jul 30 00:34:10 2014 +0200
+
+    foo.txt added
+
+commit 69204cdf0acbab201619d95ad8295928e7f411d5
+Author: Kate Hudson &lt;katehudson@example.com&gt;
+Date:   Tue Jul 29 13:14:46 2014 -0400
+
+    Fixes #6: Force pushing after amending commits</code></pre>
+<p>Now we're switching back to main and 'accidentally' removing our branch.</p>
+<pre><code class="fenced-code-block language-sh">(my-branch)$ git checkout main
+Switched to branch 'main'
+Your branch is up-to-date with 'origin/main'.
+(main)$ git branch -D my-branch
+Deleted branch my-branch (was 4e3cd85).
+(main)$ echo oh noes, deleted my branch!
+oh noes, deleted my branch!</code></pre>
+<p>At this point you should get familiar with 'reflog', an upgraded logger. It stores the history of all the action in the repo.</p>
+<pre><code class="fenced-code-block">(main)$ git reflog
+69204cd HEAD@{0}: checkout: moving from my-branch to main
+4e3cd85 HEAD@{1}: commit: foo.txt added
+69204cd HEAD@{2}: checkout: moving from main to my-branch</code></pre>
+<p>As you can see we have commit hash from our deleted branch. Let's see if we can restore our deleted branch.</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git checkout -b my-branch-help
+Switched to a new branch 'my-branch-help'
+(my-branch-help)$ git reset --hard 4e3cd85
+HEAD is now at 4e3cd85 foo.txt added
+(my-branch-help)$ ls
+README.md foo.txt</code></pre>
+<p>Voila! We got our removed file back. <code>git reflog</code> is also useful when rebasing goes terribly wrong.</p>
+<h3 class="atx" id="i-want-to-delete-a-branch">I want to delete a branch</h3>
+<p>To delete a remote branch:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git push origin --delete my-branch</code></pre>
+<p>You can also do:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git push origin :my-branch</code></pre>
+<p>To delete a local branch:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git branch -d my-branch</code></pre>
+<p>To delete a local branch that <em>has not</em> been merged to the current branch or an upstream:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git branch -D my-branch</code></pre>
+<h3 class="atx" id="i-want-to-delete-multiple-branches">I want to delete multiple branches</h3>
+<p>Say you want to delete all branches that start with <code>fix/</code>:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git branch | grep 'fix/' | xargs git branch -d</code></pre>
+<h3 class="atx" id="i-want-to-rename-a-branch">I want to rename a branch</h3>
+<p>To rename the current (local) branch:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git branch -m new-name</code></pre>
+<p>To rename a different (local) branch:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git branch -m old-name new-name</code></pre>
+<p>To delete the <code>old-name</code> remote branch and push the <code>new-name</code> local branch:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git push origin :old_name new_name</code></pre>
+<p><a name="working-on-checkout-remote-branch"></a></p>
+<h3 class="atx" id="i-want-to-checkout-to-a-remote-branch-that-someone-else-is-working-on">I want to checkout to a remote branch that someone else is working on</h3>
+<p>First, fetch all branches from remote:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git fetch --all</code></pre>
+<p>Say you want to checkout to <code>daves</code> from the remote.</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git checkout --track origin/daves
+Branch daves set up to track remote branch daves from origin.
+Switched to a new branch 'daves'</code></pre>
+<p>(<code>--track</code> is shorthand for <code>git checkout -b [branch] [remotename]/[branch]</code>)</p>
+<p>This will give you a local copy of the branch <code>daves</code>, and any update that has been pushed will also show up remotely.</p>
+<h3 class="atx" id="i-want-to-create-a-new-remote-branch-from-current-local-one">I want to create a new remote branch from current local one</h3>
+<pre><code class="fenced-code-block language-sh">$ git push &lt;remote&gt; HEAD</code></pre>
+<p>If you would also like to set that remote branch as upstream for the current one, use the following instead:</p>
+<pre><code class="fenced-code-block language-sh">$ git push -u &lt;remote&gt; HEAD</code></pre>
+<p>With the <code>upstream</code> mode and the <code>simple</code> (default in Git 2.0) mode of the <code>push.default</code> config, the following command will push the current branch with regards to the remote branch that has been registered previously with <code>-u</code>:</p>
+<pre><code class="fenced-code-block language-sh">$ git push</code></pre>
+<p>The behavior of the other modes of <code>git push</code> is described in the <a href="https://git-scm.com/docs/git-config#Documentation/git-config.txt-pushdefault">doc of <code>push.default</code></a>.</p>
+<h3 class="atx" id="i-want-to-set-a-remote-branch-as-the-upstream-for-a-local-branch">I want to set a remote branch as the upstream for a local branch</h3>
+<p>You can set a remote branch as the upstream for the current local branch using:</p>
+<pre><code class="fenced-code-block language-sh">$ git branch --set-upstream-to [remotename]/[branch]
+# or, using the shorthand:
+$ git branch -u [remotename]/[branch]</code></pre>
+<p>To set the upstream remote branch for another local branch:</p>
+<pre><code class="fenced-code-block language-sh">$ git branch -u [remotename]/[branch] [local-branch]</code></pre>
+<p><a name="head-to-track-remote-branch"></a></p>
+<h3 class="atx" id="i-want-to-set-my-head-to-track-the-default-remote-branch">I want to set my HEAD to track the default remote branch</h3>
+<p>By checking your remote branches, you can see which remote branch your HEAD is tracking. In some cases, this is not the desired branch.</p>
+<pre><code class="fenced-code-block language-sh">$ git branch -r
+  origin/HEAD -&gt; origin/gh-pages
+  origin/main</code></pre>
+<p>To change <code>origin/HEAD</code> to track <code>origin/main</code>, you can run this command:</p>
+<pre><code class="fenced-code-block language-sh">$ git remote set-head origin --auto
+origin/HEAD set to main</code></pre>
+<h3 class="atx" id="i-made-changes-on-the-wrong-branch">I made changes on the wrong branch</h3>
+<p>You've made uncommitted changes and realise you're on the wrong branch. Stash changes and apply them to the branch you want:</p>
+<pre><code class="fenced-code-block language-sh">(wrong_branch)$ git stash
+(wrong_branch)$ git checkout &lt;correct_branch&gt;
+(correct_branch)$ git stash apply</code></pre>
+<p><a name="split-branch-into-two"></a></p>
+<h3 class="atx" id="i-want-to-split-a-branch-into-two">I want to split a branch into two</h3>
+<p>You've made a lot of commits on a branch and now want to separate it into two, ending with a branch up to an earlier commit and another with all the changes.</p>
+<p>Use <code>git log</code> to find the commit where you want to split. Then do the following:</p>
+<pre><code class="fenced-code-block language-sh">(original_branch)$ git checkout -b new_branch
+(new_branch)$ git checkout original_branch
+(original_branch)$ git reset --hard &lt;sha1 split here&gt;</code></pre>
+<p>If you had previously pushed the <code>original_branch</code> to remote, you will need to do a force push. For more information check <a href="https://stackoverflow.com/questions/28983458/how-to-split-a-branch-in-two-with-git/28983843#28983843">Stack Overflow</a></p>
+<h2 class="atx" id="rebasing-and-merging">Rebasing and Merging</h2>
+<p><a name="undo-rebase"></a></p>
+<h3 class="atx" id="i-want-to-undo-rebasemerge">I want to undo rebase/merge</h3>
+<p>You may have merged or rebased your current branch with a wrong branch, or you can't figure it out or finish the rebase/merge process. Git saves the original HEAD pointer in a variable called ORIG_HEAD before doing dangerous operations, so it is simple to recover your branch at the state before the rebase/merge.</p>
+<pre><code class="fenced-code-block language-sh">(my-branch)$ git reset --hard ORIG_HEAD</code></pre>
+<p><a name="force-push-rebase"></a></p>
+<h3 class="atx" id="i-rebased-but-i-donand39t-want-to-force-push">I rebased, but I don't want to force push</h3>
+<p>Unfortunately, you have to force push, if you want those changes to be reflected on the remote branch. This is because you have changed the history. The remote branch won't accept changes unless you force push. This is one of the main reasons many people use a merge workflow, instead of a rebasing workflow - large teams can get into trouble with developers force pushing. Use this with caution. A safer way to use rebase is not to reflect your changes on the remote branch at all, and instead to do the following:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git checkout my-branch
+(my-branch)$ git rebase -i main
+(my-branch)$ git checkout main
+(main)$ git merge --ff-only my-branch</code></pre>
+<p>For more, see <a href="https://stackoverflow.com/questions/11058312/how-can-i-use-git-rebase-without-requiring-a-forced-push">this SO thread</a>.</p>
+<p><a name="interactive-rebase"></a></p>
+<h3 class="atx" id="i-need-to-combine-commits">I need to combine commits</h3>
+<p>Let's suppose you are working in a branch that is/will become a pull-request against <code>main</code>. In the simplest case when all you want to do is to combine <em>all</em> commits into a single one and you don't care about commit timestamps, you can reset and recommit. Make sure the main branch is up to date and all your changes committed, then:</p>
+<pre><code class="fenced-code-block language-sh">(my-branch)$ git reset --soft main
+(my-branch)$ git commit -am "New awesome feature"</code></pre>
+<p>If you want more control, and also to preserve timestamps, you need to do something called an interactive rebase:</p>
+<pre><code class="fenced-code-block language-sh">(my-branch)$ git rebase -i main</code></pre>
+<p>If you aren't working against another branch you'll have to rebase relative to your <code>HEAD</code>. If you want to squash the last 2 commits, for example, you'll have to rebase against <code>HEAD~2</code>. For the last 3, <code>HEAD~3</code>, etc.</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git rebase -i HEAD~2</code></pre>
+<p>After you run the interactive rebase command, you will see something like this in your  text editor:</p>
+<pre><code class="fenced-code-block language-vim">pick a9c8a1d Some refactoring
+pick 01b2fd8 New awesome feature
+pick b729ad5 fixup
+pick e3851e8 another <span class="token keyword">fix</span>
+
+# Rebase 8074d12<span class="token operator">.</span><span class="token operator">.</span>b729ad5 onto 8074d12
+#
+# Commands<span class="token punctuation">:</span>
+#  <span class="token keyword">p</span><span class="token punctuation">,</span> pick <span class="token operator">=</span> use commit
+#  <span class="token keyword">r</span><span class="token punctuation">,</span> reword <span class="token operator">=</span> use commit<span class="token punctuation">,</span> but <span class="token keyword">edit</span> the commit message
+#  <span class="token keyword">e</span><span class="token punctuation">,</span> <span class="token keyword">edit</span> <span class="token operator">=</span> use commit<span class="token punctuation">,</span> but <span class="token keyword">stop</span> <span class="token keyword">for</span> amending
+#  s<span class="token punctuation">,</span> squash <span class="token operator">=</span> use commit<span class="token punctuation">,</span> but meld into <span class="token keyword">previous</span> commit
+#  <span class="token keyword">f</span><span class="token punctuation">,</span> fixup <span class="token operator">=</span> like <span class="token string">"squash"</span><span class="token punctuation">,</span> but discard this commit's log message
+#  <span class="token keyword">x</span><span class="token punctuation">,</span> exec <span class="token operator">=</span> run command <span class="token punctuation">(</span>the rest of the line<span class="token punctuation">)</span> using <span class="token keyword">shell</span>
+#
+# These <span class="token builtin">lines</span> can <span class="token keyword">be</span> re<span class="token operator">-</span>ordered<span class="token punctuation">;</span> they are executed from <span class="token builtin">top</span> <span class="token keyword">to</span> bottom<span class="token operator">.</span>
+#
+# If you remove a line here THAT COMMIT WILL BE LOST<span class="token operator">.</span>
+#
+# However<span class="token punctuation">,</span> <span class="token keyword">if</span> you remove everything<span class="token punctuation">,</span> the rebase will <span class="token keyword">be</span> aborted<span class="token operator">.</span>
+#
+# Note that empty commits are commented out</code></pre>
+<p>All the lines beginning with a <code>#</code> are comments, they won't affect your rebase.</p>
+<p>Then you replace <code>pick</code> commands with any in the list above, and you can also remove commits by removing corresponding lines.</p>
+<p>For example, if you want to <strong>leave the oldest (first) commit alone and combine all the following commits with the second oldest</strong>, you should edit the letter next to each commit except the first and the second to say <code>f</code>:</p>
+<pre><code class="fenced-code-block language-vim">pick a9c8a1d Some refactoring
+pick 01b2fd8 New awesome feature
+<span class="token keyword">f</span> b729ad5 fixup
+<span class="token keyword">f</span> e3851e8 another <span class="token keyword">fix</span></code></pre>
+<p>If you want to combine these commits <strong>and rename the commit</strong>, you should additionally add an <code>r</code> next to the second commit or simply use <code>s</code> instead of <code>f</code>:</p>
+<pre><code class="fenced-code-block language-vim">pick a9c8a1d Some refactoring
+pick 01b2fd8 New awesome feature
+s b729ad5 fixup
+s e3851e8 another <span class="token keyword">fix</span></code></pre>
+<p>You can then rename the commit in the next text prompt that pops up.</p>
+<pre><code class="fenced-code-block language-vim">Newer<span class="token punctuation">,</span> awesomer features
+
+# Please enter the commit message <span class="token keyword">for</span> your <span class="token keyword">changes</span><span class="token operator">.</span> Lines starting
+# with <span class="token string">'#'</span> will <span class="token keyword">be</span> ignored<span class="token punctuation">,</span> and an empty message aborts the commit<span class="token operator">.</span>
+# rebase <span class="token keyword">in</span> progress<span class="token punctuation">;</span> onto 8074d12
+# You are currently editing a commit <span class="token keyword">while</span> rebasing branch <span class="token string">'main'</span> <span class="token keyword">on</span> <span class="token string">'8074d12'</span><span class="token operator">.</span>
+#
+# Changes <span class="token keyword">to</span> <span class="token keyword">be</span> committed<span class="token punctuation">:</span>
+#   <span class="token builtin">modified</span><span class="token punctuation">:</span>   README<span class="token operator">.</span>md
+#</code></pre>
+<p>If everything is successful, you should see something like this:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ Successfully rebased and updated refs/heads/main.</code></pre>
+<h4 class="atx" id="safe-merging-strategy">Safe merging strategy</h4>
+<p><code>--no-commit</code> performs the merge but pretends the merge failed and does not autocommit, giving the user a chance to inspect and further tweak the merge result before committing. <code>no-ff</code> maintains evidence that a feature branch once existed, keeping project history consistent.</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git merge --no-ff --no-commit my-branch</code></pre>
+<h4 class="atx" id="i-need-to-merge-a-branch-into-a-single-commit">I need to merge a branch into a single commit</h4>
+<pre><code class="fenced-code-block language-sh">(main)$ git merge --squash my-branch</code></pre>
+<p><a name="rebase-unpushed-commits"></a></p>
+<h4 class="atx" id="i-want-to-combine-only-unpushed-commits">I want to combine only unpushed commits</h4>
+<p>Sometimes you have several work in progress commits that you want to combine before you push them upstream. You don't want to accidentally combine any commits that have already been pushed upstream because someone else may have already made commits that reference them.</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git rebase -i @{u}</code></pre>
+<p>This will do an interactive rebase that lists only the commits that you haven't already pushed, so it will be safe to reorder/fix/squash anything in the list.</p>
+<h4 class="atx" id="i-need-to-abort-the-merge">I need to abort the merge</h4>
+<p>Sometimes the merge can produce problems in certain files, in those cases we can use the option <code>abort</code> to abort the current conflict resolution process, and try to reconstruct the pre-merge state.</p>
+<pre><code class="fenced-code-block language-sh">(my-branch)$ git merge --abort</code></pre>
+<p>This command is available since Git version &gt;= 1.7.4</p>
+<h3 class="atx" id="i-need-to-update-the-parent-commit-of-my-branch">I need to update the parent commit of my branch</h3>
+<p>Say I have a main branch, a feature-1 branch branched from main, and a feature-2 branch branched off of feature-1. If I make a commit to feature-1, then the parent commit of feature-2 is no longer accurate (it should be the head of feature-1, since we branched off of it). We can fix this with <code>git rebase --onto</code>.</p>
+<pre><code class="fenced-code-block language-sh">(feature-2)$ git rebase --onto feature-1 &lt;the first commit in your feature-2 branch that you don't want to bring along&gt; feature-2</code></pre>
+<p>This helps in sticky scenarios where you might have a feature built on another feature that hasn't been merged yet, and a bugfix on the feature-1 branch needs to be reflected in your feature-2 branch.</p>
+<h3 class="atx" id="check-if-all-commits-on-a-branch-are-merged">Check if all commits on a branch are merged</h3>
+<p>To check if all commits on a branch are merged into another branch, you should diff between the heads (or any commits) of those branches:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git log --graph --left-right --cherry-pick --oneline HEAD...feature/120-on-scroll</code></pre>
+<p>This will tell you if any commits are in one but not the other, and will give you a list of any nonshared between the branches. Another option is to do this:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git log main ^feature/120-on-scroll --no-merges</code></pre>
+<h3 class="atx" id="possible-issues-with-interactive-rebases">Possible issues with interactive rebases</h3>
+<p><a name="noop"></a></p>
+<h4 class="atx" id="the-rebase-editing-screen-says-and39noopand39">The rebase editing screen says 'noop'</h4>
+<p>If you're seeing this:</p>
+<pre><code class="fenced-code-block">noop</code></pre>
+<p>That means you are trying to rebase against a branch that is at an identical commit, or is <em>ahead</em> of your current branch. You can try:</p>
+<ul>
+<li>making sure your main branch is where it should be</li>
+<li>rebase against <code>HEAD~2</code> or earlier instead</li>
+</ul>
+<p><a name="merge-conflict"></a></p>
+<h4 class="atx" id="there-were-conflicts">There were conflicts</h4>
+<p>If you are unable to successfully complete the rebase, you may have to resolve conflicts.</p>
+<p>First run <code>git status</code> to see which files have conflicts in them:</p>
+<pre><code class="fenced-code-block language-sh">(my-branch)$ git status
+On branch my-branch
+Changes not staged for commit:
+  (use "git add &lt;file&gt;..." to update what will be committed)
+  (use "git checkout -- &lt;file&gt;..." to discard changes in working directory)
+
+  both modified:   README.md</code></pre>
+<p>In this example, <code>README.md</code> has conflicts. Open that file and look for the following:</p>
+<pre><code class="fenced-code-block language-vim">   <span class="token operator">&lt;</span><span class="token operator">&lt;</span><span class="token operator">&lt;</span><span class="token operator">&lt;</span><span class="token operator">&lt;</span><span class="token operator">&lt;</span><span class="token operator">&lt;</span> HEAD
+   some code
+   <span class="token operator">==</span><span class="token operator">==</span><span class="token operator">==</span><span class="token operator">==</span><span class="token operator">=</span>
+   some code
+   <span class="token operator">&gt;</span><span class="token operator">&gt;</span><span class="token operator">&gt;</span><span class="token operator">&gt;</span><span class="token operator">&gt;</span><span class="token operator">&gt;</span><span class="token operator">&gt;</span> <span class="token keyword">new</span><span class="token operator">-</span>commit</code></pre>
+<p>You will need to resolve the differences between the code that was added in your new commit (in the example, everything from the middle line to <code>new-commit</code>) and your <code>HEAD</code>.</p>
+<p>If you want to keep one branch's version of the code, you can use <code>--ours</code> or <code>--theirs</code>:</p>
+<pre><code class="fenced-code-block language-sh">(main*)$ git checkout --ours README.md</code></pre>
+<ul>
+<li>When <em>merging</em>, use <code>--ours</code> to keep changes from the local branch, or <code>--theirs</code> to keep changes from the other branch.</li>
+<li>When <em>rebasing</em>, use <code>--theirs</code> to keep changes from the local branch, or <code>--ours</code> to keep changes from the other branch. For an explanation of this swap, see <a href="https://git-scm.com/docs/git-rebase#Documentation/git-rebase.txt---merge">this note in the Git documentation</a>.</li>
+</ul>
+<p>If the merges are more complicated, you can use a visual diff editor:</p>
+<pre><code class="fenced-code-block language-sh">(main*)$ git mergetool -t opendiff</code></pre>
+<p>After you have resolved all conflicts and tested your code, <code>git add</code> the files you have changed, and then continue the rebase with <code>git rebase --continue</code></p>
+<pre><code class="fenced-code-block language-sh">(my-branch)$ git add README.md
+(my-branch)$ git rebase --continue</code></pre>
+<p>If after resolving all the conflicts you end up with an identical tree to what it was before the commit, you need to <code>git rebase --skip</code> instead.</p>
+<p>If at any time you want to stop the entire rebase and go back to the original state of your branch, you can do so:</p>
+<pre><code class="fenced-code-block language-sh">(my-branch)$ git rebase --abort</code></pre>
+<p><a name="stashing"></a></p>
+<h2 class="atx" id="stash">Stash</h2>
+<h3 class="atx" id="stash-all-edits">Stash all edits</h3>
+<p>To stash all the edits in your working directory</p>
+<pre><code class="fenced-code-block language-sh">$ git stash</code></pre>
+<p>If you also want to stash untracked files, use <code>-u</code> option.</p>
+<pre><code class="fenced-code-block language-sh">$ git stash -u</code></pre>
+<h3 class="atx" id="stash-specific-files">Stash specific files</h3>
+<p>To stash only one file from your working directory</p>
+<pre><code class="fenced-code-block language-sh">$ git stash push working-directory-path/filename.ext</code></pre>
+<p>To stash multiple files from your working directory</p>
+<pre><code class="fenced-code-block language-sh">$ git stash push working-directory-path/filename1.ext working-directory-path/filename2.ext</code></pre>
+<p><a name="stash-msg"></a></p>
+<h3 class="atx" id="stash-with-message">Stash with message</h3>
+<pre><code class="fenced-code-block language-sh">$ git stash save &lt;message&gt;</code></pre>
+<p>or</p>
+<pre><code class="fenced-code-block language-sh">$ git stash push -m &lt;message&gt;</code></pre>
+<p><a name="stash-apply-specific"></a></p>
+<h3 class="atx" id="apply-a-specific-stash-from-list">Apply a specific stash from list</h3>
+<p>First check your list of stashes with message using</p>
+<pre><code class="fenced-code-block language-sh">$ git stash list</code></pre>
+<p>Then apply a specific stash from the list using</p>
+<pre><code class="fenced-code-block language-sh">$ git stash apply "stash@{n}"</code></pre>
+<p>Here, 'n' indicates the position of the stash in the stack. The topmost stash will be position 0.</p>
+<p>Furthermore, using a time-based stash reference is also possible.</p>
+<pre><code class="fenced-code-block language-sh">$ git stash apply "stash@{2.hours.ago}"</code></pre>
+<p><a name="stage-and-keep-unstaged"></a></p>
+<h3 class="atx" id="stash-while-keeping-unstaged-edits">Stash while keeping unstaged edits</h3>
+<p>You can manually create a <code>stash commit</code>, and then use <code>git stash store</code>.</p>
+<pre><code class="fenced-code-block language-sh">$ git stash create
+$ git stash store -m &lt;message&gt; CREATED_SHA1</code></pre>
+<h2 class="atx" id="finding">Finding</h2>
+<h3 class="atx" id="i-want-to-find-a-string-in-any-commit">I want to find a string in any commit</h3>
+<p>To find a certain string which was introduced in any commit, you can use the following structure:</p>
+<pre><code class="fenced-code-block language-sh">$ git log -S "string to find"</code></pre>
+<p>Commons parameters:</p>
+<ul>
+<li><p><code>--source</code> means to show the ref name given on the command line by which each commit was reached.</p>
+</li>
+<li><p><code>--all</code> means to start from every branch.</p>
+</li>
+<li><p><code>--reverse</code> prints in reverse order, it means that will show the first commit that made the change.</p>
+</li>
+</ul>
+<p><a name="find-by-committer"></a></p>
+<h3 class="atx" id="i-want-to-find-by-authorcommitter">I want to find by author/committer</h3>
+<p>To find all commits by author/committer you can use:</p>
+<pre><code class="fenced-code-block language-sh">$ git log --author=&lt;name or email&gt;
+$ git log --committer=&lt;name or email&gt;</code></pre>
+<p>Keep in mind that author and committer are not the same. The <code>--author</code> is the person who originally wrote the code; on the other hand, the <code>--committer</code>, is the person who committed the code on behalf of the original author.</p>
+<h3 class="atx" id="i-want-to-list-commits-containing-specific-files">I want to list commits containing specific files</h3>
+<p>To find all commits containing a specific file you can use:</p>
+<pre><code class="fenced-code-block language-sh">$ git log -- &lt;path to file&gt;</code></pre>
+<p>You would usually specify an exact path, but you may also use wild cards in the path and file name:</p>
+<pre><code class="fenced-code-block language-sh">$ git log -- **/*.js</code></pre>
+<p>While using wildcards, it's useful to inform <code>--name-status</code> to see the list of committed files:</p>
+<pre><code class="fenced-code-block language-sh">$ git log --name-status -- **/*.js</code></pre>
+<p><a name="view-commit-history-for-specific-function"></a></p>
+<h3 class="atx" id="i-want-to-view-the-commit-history-for-a-specific-function">I want to view the commit history for a specific function</h3>
+<p>To trace the evolution of a single function you can use:</p>
+<pre><code class="fenced-code-block language-sh">$ git log -L :FunctionName:FilePath</code></pre>
+<p>Note that you can combine this with further <code>git log</code> options, like <a href="https://git-scm.com/docs/gitrevisions">revision ranges</a> and <a href="https://git-scm.com/docs/git-log/#_commit_limiting">commit limits</a>.</p>
+<h3 class="atx" id="find-a-tag-where-a-commit-is-referenced">Find a tag where a commit is referenced</h3>
+<p>To find all tags containing a specific commit:</p>
+<pre><code class="fenced-code-block language-sh">$ git tag --contains &lt;commitid&gt;</code></pre>
+<h2 class="atx" id="submodules">Submodules</h2>
+<p><a name="clone-submodules"></a></p>
+<h3 class="atx" id="clone-all-submodules">Clone all submodules</h3>
+<pre><code class="fenced-code-block language-sh">$ git clone --recursive git://github.com/foo/bar.git</code></pre>
+<p>If already cloned:</p>
+<pre><code class="fenced-code-block language-sh">$ git submodule update --init --recursive</code></pre>
+<p><a name="delete-submodule"></a></p>
+<h3 class="atx" id="remove-a-submodule">Remove a submodule</h3>
+<p>Creating a submodule is pretty straight-forward, but deleting them less so. The commands you need are:</p>
+<pre><code class="fenced-code-block language-sh">$ git submodule deinit submodulename
+$ git rm submodulename
+$ git rm --cached submodulename
+$ rm -rf .git/modules/submodulename</code></pre>
+<h2 class="atx" id="miscellaneous-objects">Miscellaneous Objects</h2>
+<h3 class="atx" id="copy-a-folder-or-file-from-one-branch-to-another">Copy a folder or file from one branch to another</h3>
+<pre><code class="fenced-code-block language-sh">$ git checkout &lt;branch-you-want-the-directory-from&gt; -- &lt;folder-name or file-name&gt;</code></pre>
+<h3 class="atx" id="restore-a-deleted-file">Restore a deleted file</h3>
+<p>First find the commit when the file last existed:</p>
+<pre><code class="fenced-code-block language-sh">$ git rev-list -n 1 HEAD -- filename</code></pre>
+<p>Then checkout that file:</p>
+<pre><code class="fenced-code-block">git checkout deletingcommitid^ -- filename</code></pre>
+<h3 class="atx" id="delete-tag">Delete tag</h3>
+<pre><code class="fenced-code-block language-sh">$ git tag -d &lt;tag_name&gt;
+$ git push &lt;remote&gt; :refs/tags/&lt;tag_name&gt;</code></pre>
+<p><a name="recover-tag"></a></p>
+<h3 class="atx" id="recover-a-deleted-tag">Recover a deleted tag</h3>
+<p>If you want to recover a tag that was already deleted, you can do so by following these steps: First, you need to find the unreachable tag:</p>
+<pre><code class="fenced-code-block language-sh">$ git fsck --unreachable | grep tag</code></pre>
+<p>Make a note of the tag's hash. Then, restore the deleted tag with following, making use of <a href="https://git-scm.com/docs/git-update-ref"><code>git update-ref</code></a>:</p>
+<pre><code class="fenced-code-block language-sh">$ git update-ref refs/tags/&lt;tag_name&gt; &lt;hash&gt;</code></pre>
+<p>Your tag should now have been restored.</p>
+<h3 class="atx" id="deleted-patch">Deleted Patch</h3>
+<p>If someone has sent you a pull request on GitHub, but then deleted their original fork, you will be unable to clone their repository or to use <code>git am</code> as the <a href="https://github.com/blog/967-github-secrets">.diff, .patch</a> URLs become unavailable. But you can checkout the PR itself using <a href="https://gist.github.com/piscisaureus/3342247">GitHub's special refs</a>. To fetch the content of PR#1 into a new branch called pr_1:</p>
+<pre><code class="fenced-code-block language-sh">$ git fetch origin refs/pull/1/head:pr_1
+From github.com:foo/bar
+ * [new ref]         refs/pull/1/head -&gt; pr_1</code></pre>
+<h3 class="atx" id="exporting-a-repository-as-a-zip-file">Exporting a repository as a Zip file</h3>
+<pre><code class="fenced-code-block language-sh">$ git archive --format zip --output /full/path/to/zipfile.zip main</code></pre>
+<h3 class="atx" id="push-a-branch-and-a-tag-that-have-the-same-name">Push a branch and a tag that have the same name</h3>
+<p>If there is a tag on a remote repository that has the same name as a branch you will get the following error when trying to push that branch with a standard <code>$ git push &lt;remote&gt; &lt;branch&gt;</code> command.</p>
+<pre><code class="fenced-code-block language-sh">$ git push origin &lt;branch&gt;
+error: dst refspec same matches more than one.
+error: failed to push some refs to '&lt;git server&gt;'</code></pre>
+<p>Fix this by specifying you want to push the head reference.</p>
+<pre><code class="fenced-code-block language-sh">$ git push origin refs/heads/&lt;branch-name&gt;</code></pre>
+<p>If you want to push a tag to a remote repository that has the same name as a branch, you can use a similar command.</p>
+<pre><code class="fenced-code-block language-sh">$ git push origin refs/tags/&lt;tag-name&gt;</code></pre>
+<h2 class="atx" id="tracking-files">Tracking Files</h2>
+<p><a name="change-file-name-capitalization-without-changing-contents"></a></p>
+<h3 class="atx" id="i-want-to-change-a-file-nameand39s-capitalization-without-changing-the-contents-of-the-file">I want to change a file name's capitalization, without changing the contents of the file</h3>
+<pre><code class="fenced-code-block language-sh">(main)$ git mv --force myfile MyFile</code></pre>
+<h3 class="atx" id="i-want-to-overwrite-local-files-when-doing-a-git-pull">I want to overwrite local files when doing a git pull</h3>
+<pre><code class="fenced-code-block language-sh">(main)$ git fetch --all
+(main)$ git reset --hard origin/main</code></pre>
+<p><a name="remove-from-git"></a></p>
+<h3 class="atx" id="i-want-to-remove-a-file-from-git-but-keep-the-file">I want to remove a file from Git but keep the file</h3>
+<pre><code class="fenced-code-block language-sh">(main)$ git rm --cached log.txt</code></pre>
+<h3 class="atx" id="i-want-to-revert-a-file-to-a-specific-revision">I want to revert a file to a specific revision</h3>
+<p>Assuming the hash of the commit you want is c5f567:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git checkout c5f567 -- file1/to/restore file2/to/restore</code></pre>
+<p>If you want to revert to changes made just 1 commit before c5f567, pass the commit hash as c5f567~1:</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git checkout c5f567~1 -- file1/to/restore file2/to/restore</code></pre>
+<h3 class="atx" id="i-want-to-list-changes-of-a-specific-file-between-commits-or-branches">I want to list changes of a specific file between commits or branches</h3>
+<p>Assuming you want to compare last commit with file from commit c5f567:</p>
+<pre><code class="fenced-code-block language-sh">$ git diff HEAD:path_to_file/file c5f567:path_to_file/file
+# or
+$ git diff HEAD c5f567 -- path_to_file/file</code></pre>
+<p>If you are going to compare changes between the tips of the <code>main</code> and the <code>staging</code> branches:</p>
+<pre><code class="fenced-code-block language-sh">$ git diff main:path_to_file/file staging:path_to_file/file
+# or
+$ git diff main staging -- path_to_file/file</code></pre>
+<h3 class="atx" id="i-want-git-to-ignore-changes-to-a-specific-file">I want Git to ignore changes to a specific file</h3>
+<p>This works great for config templates or other files that require locally adding credentials that shouldn't be committed.</p>
+<pre><code class="fenced-code-block language-sh">$ git update-index --assume-unchanged file-to-ignore</code></pre>
+<p>Note that this does <em>not</em> remove the file from source control - it is only ignored locally. To undo this and tell Git to notice changes again, this clears the ignore flag:</p>
+<pre><code class="fenced-code-block language-sh">$ git update-index --no-assume-unchanged file-to-stop-ignoring</code></pre>
+<h2 class="atx" id="debugging-with-git">Debugging with Git</h2>
+<p>The <a href="https://git-scm.com/docs/git-bisect">git-bisect</a> command uses a binary search to find which commit in your Git history introduced a bug.</p>
+<p>Suppose you're on the <code>main</code> branch, and you want to find the commit that broke some feature. You start bisect:</p>
+<pre><code class="fenced-code-block language-sh">$ git bisect start</code></pre>
+<p>Then you should specify which commit is bad, and which one is known to be good. Assuming that your <em>current</em> version is bad, and <code>v1.1.1</code> is good:</p>
+<pre><code class="fenced-code-block language-sh">$ git bisect bad
+$ git bisect good v1.1.1</code></pre>
+<p>Now <code>git-bisect</code> selects a commit in the middle of the range that you specified, checks it out, and asks you whether it's good or bad. You should see something like:</p>
+<pre><code class="fenced-code-block language-sh">$ Bisecting: 5 revision left to test after this (roughly 5 step)
+$ [c44abbbee29cb93d8499283101fe7c8d9d97f0fe] Commit message
+$ (c44abbb)$</code></pre>
+<p>You will now check if this commit is good or bad. If it's good:</p>
+<pre><code class="fenced-code-block language-sh">$ (c44abbb)$ git bisect good</code></pre>
+<p>and <code>git-bisect</code> will select another commit from the range for you. This process (selecting <code>good</code> or <code>bad</code>) will repeat until there are no more revisions left to inspect, and the command will finally print a description of the <strong>first</strong> bad commit.</p>
+<h2 class="atx" id="configuration">Configuration</h2>
+<h3 class="atx" id="i-want-to-add-aliases-for-some-git-commands">I want to add aliases for some Git commands</h3>
+<p>On OS X and Linux, your git configuration file is stored in <code>~/.gitconfig</code>.  I've added some example aliases I use as shortcuts (and some of my common typos) in the <code>[alias]</code> section as shown below:</p>
+<pre><code class="fenced-code-block language-vim"><span class="token punctuation">[</span>alias<span class="token punctuation">]</span>
+    a <span class="token operator">=</span> add
+    amend <span class="token operator">=</span> commit <span class="token operator">-</span><span class="token operator">-</span>amend
+    <span class="token keyword">c</span> <span class="token operator">=</span> commit
+    <span class="token keyword">ca</span> <span class="token operator">=</span> commit <span class="token operator">-</span><span class="token operator">-</span>amend
+    <span class="token builtin">ci</span> <span class="token operator">=</span> commit <span class="token operator">-</span>a
+    <span class="token keyword">co</span> <span class="token operator">=</span> checkout
+    <span class="token keyword">d</span> <span class="token operator">=</span> <span class="token builtin">diff</span>
+    dc <span class="token operator">=</span> <span class="token builtin">diff</span> <span class="token operator">-</span><span class="token operator">-</span>changed
+    <span class="token keyword">ds</span> <span class="token operator">=</span> <span class="token builtin">diff</span> <span class="token operator">-</span><span class="token operator">-</span>staged
+    extend <span class="token operator">=</span> commit <span class="token operator">-</span><span class="token operator">-</span>amend <span class="token operator">-</span>C HEAD
+    <span class="token keyword">f</span> <span class="token operator">=</span> fetch
+    loll <span class="token operator">=</span> log <span class="token operator">-</span><span class="token operator">-</span>graph <span class="token operator">-</span><span class="token operator">-</span>decorate <span class="token operator">-</span><span class="token operator">-</span>pretty<span class="token operator">=</span>oneline <span class="token operator">-</span><span class="token operator">-</span>abbrev<span class="token operator">-</span>commit
+    <span class="token keyword">m</span> <span class="token operator">=</span> merge
+    one <span class="token operator">=</span> log <span class="token operator">-</span><span class="token operator">-</span>pretty<span class="token operator">=</span>oneline
+    outstanding <span class="token operator">=</span> rebase <span class="token operator">-</span>i @<span class="token punctuation">{</span><span class="token keyword">u</span><span class="token punctuation">}</span>
+    reword <span class="token operator">=</span> commit <span class="token operator">-</span><span class="token operator">-</span>amend <span class="token operator">-</span><span class="token operator">-</span><span class="token keyword">only</span>
+    s <span class="token operator">=</span> status
+    unpushed <span class="token operator">=</span> log @<span class="token punctuation">{</span><span class="token keyword">u</span><span class="token punctuation">}</span>
+    <span class="token builtin">wc</span> <span class="token operator">=</span> whatchanged
+    wip <span class="token operator">=</span> rebase <span class="token operator">-</span>i @<span class="token punctuation">{</span><span class="token keyword">u</span><span class="token punctuation">}</span>
+    zap <span class="token operator">=</span> fetch <span class="token operator">-</span><span class="token keyword">p</span>
+    day <span class="token operator">=</span> log <span class="token operator">-</span><span class="token operator">-</span>reverse <span class="token operator">-</span><span class="token operator">-</span>no<span class="token operator">-</span>merges <span class="token operator">-</span><span class="token operator">-</span>branches<span class="token operator">=</span><span class="token operator">*</span> <span class="token operator">-</span><span class="token operator">-</span>date<span class="token operator">=</span>local <span class="token operator">-</span><span class="token operator">-</span>since<span class="token operator">=</span>midnight <span class="token operator">-</span><span class="token operator">-</span>author<span class="token operator">=</span>\<span class="token comment">"$(git config --get user.name)\"</span>
+    <span class="token keyword">delete</span><span class="token operator">-</span>merged<span class="token operator">-</span>branches <span class="token operator">=</span> <span class="token string">"!f() { git checkout --quiet main &amp;&amp; git branch --merged | grep --invert-match '\\*' | xargs -n 1 git branch --delete; git checkout --quiet @{-1}; }; f"</span></code></pre>
+<h3 class="atx" id="i-want-to-add-an-empty-directory-to-my-repository">I want to add an empty directory to my repository</h3>
+<p>You can’t! Git doesn’t support this, but there’s a hack. You can create a .gitignore file in the directory with the following contents:</p>
+<pre><code class="fenced-code-block"> # Ignore everything in this directory
+ *
+ # Except this file
+ !.gitignore</code></pre>
+<p>Another common convention is to make an empty file in the folder, titled .gitkeep.</p>
+<pre><code class="fenced-code-block language-sh">$ mkdir mydir
+$ touch mydir/.gitkeep</code></pre>
+<p>You can also name the file as just .keep , in which case the second line above would be <code>touch mydir/.keep</code></p>
+<h3 class="atx" id="i-want-to-cache-a-username-and-password-for-a-repository">I want to cache a username and password for a repository</h3>
+<p>You might have a repository that requires authentication.  In which case you can cache a username and password so you don't have to enter it on every push and pull. Credential helper can do this for you.</p>
+<pre><code class="fenced-code-block language-sh">$ git config --global credential.helper cache
+# Set git to use the credential memory cache</code></pre>
+<pre><code class="fenced-code-block language-sh">$ git config --global credential.helper 'cache --timeout=3600'
+# Set the cache to timeout after 1 hour (setting is in seconds)</code></pre>
+<p>To find a credential helper:</p>
+<pre><code class="fenced-code-block language-sh">$ git help -a | grep credential
+# Shows you possible credential helpers</code></pre>
+<p>For OS specific credential caching:</p>
+<pre><code class="fenced-code-block language-sh">$ git config --global credential.helper osxkeychain
+# For OSX</code></pre>
+<pre><code class="fenced-code-block language-sh">$ git config --global credential.helper manager
+# Git for Windows 2.7.3+</code></pre>
+<pre><code class="fenced-code-block language-sh">$ git config --global credential.helper gnome-keyring
+# Ubuntu and other GNOME-based distros</code></pre>
+<p>More credential helpers can likely be found for different distributions and operating systems.</p>
+<h3 class="atx" id="i-want-to-make-git-ignore-permissions-and-filemode-changes">I want to make Git ignore permissions and filemode changes</h3>
+<pre><code class="fenced-code-block language-sh">$ git config core.fileMode false</code></pre>
+<p>If you want to make this the default behaviour for logged-in users, then use:</p>
+<pre><code class="fenced-code-block language-sh">$ git config --global core.fileMode false</code></pre>
+<h3 class="atx" id="i-want-to-set-a-global-user">I want to set a global user</h3>
+<p>To configure user information used across all local repositories, and to set a name that is identifiable for credit when review version history:</p>
+<pre><code class="fenced-code-block language-sh">$ git config --global user.name “[firstname lastname]”</code></pre>
+<p>To set an email address that will be associated with each history marker:</p>
+<pre><code class="fenced-code-block language-sh">git config --global user.email “[valid-email]”</code></pre>
+<h2 class="atx" id="iand39ve-no-idea-what-i-did-wrong">I've no idea what I did wrong</h2>
+<p>So, you're screwed - you <code>reset</code> something, or you merged the wrong branch, or you force pushed and now you can't find your commits. You know, at some point, you were doing alright, and you want to go back to some state you were at.</p>
+<p>This is what <code>git reflog</code> is for. <code>reflog</code> keeps track of any changes to the tip of a branch, even if that tip isn't referenced by a branch or a tag. Basically, every time HEAD changes, a new entry is added to the reflog. This only works for local repositories, sadly, and it only tracks movements (not changes to a file that weren't recorded anywhere, for instance).</p>
+<pre><code class="fenced-code-block language-sh">(main)$ git reflog
+0a2e358 HEAD@{0}: reset: moving to HEAD~2
+0254ea7 HEAD@{1}: checkout: moving from 2.2 to main
+c10f740 HEAD@{2}: checkout: moving from main to 2.2</code></pre>
+<p>The reflog above shows a checkout from main to the 2.2 branch and back. From there, there's a hard reset to an older commit. The latest activity is represented at the top labeled <code>HEAD@{0}</code>.</p>
+<p>If it turns out that you accidentally moved back, the reflog will contain the commit main pointed to (0254ea7) before you accidentally dropped 2 commits.</p>
+<pre><code class="fenced-code-block language-sh">$ git reset --hard 0254ea7</code></pre>
+<p>Using <code>git reset</code> it is then possible to change main back to the commit it was before. This provides a safety net in case history was accidentally changed.</p>
+<p>(copied and edited from <a href="https://www.atlassian.com/git/tutorials/rewriting-history/git-reflog">Source</a>).</p>
+<p><a name="git-shortcuts"></a></p>
+<h2 class="atx" id="git-shortcuts">Git Shortcuts</h2>
+<h3 class="atx" id="git-bash">Git Bash</h3>
+<p>Once you're comfortable with what the above commands are doing, you might want to create some shortcuts for Git Bash. This allows you to work a lot faster by doing complex tasks in really short commands.</p>
+<pre><code class="fenced-code-block language-sh">alias sq=squash
+
+function squash() {
+    git rebase -i HEAD~$1
+}</code></pre>
+<p>Copy those commands to your .bashrc or .bash_profile.</p>
+<h3 class="atx" id="powershell-on-windows">PowerShell on Windows</h3>
+<p>If you are using PowerShell on Windows, you can also set up aliases and functions. Add these commands to your profile, whose path is defined in the <code>$profile</code> variable. Learn more at the <a href="https://docs.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_profiles">About Profiles</a> page on the Microsoft documentation site.</p>
+<pre><code class="fenced-code-block language-powershell"><span class="token function">Set-Alias</span> sq Squash-Commits
+
+<span class="token keyword">function</span> Squash-Commits <span class="token punctuation">{</span>
+  git rebase <span class="token operator">-</span>i HEAD~<span class="token variable">$1</span>
+<span class="token punctuation">}</span></code></pre>
+<h1 class="atx" id="other-resources">Other Resources</h1>
+<h2 class="atx" id="books">Books</h2>
+<ul>
+<li><a href="https://www.learnenough.com/git-tutorial">Learn Enough Git to Be Dangerous</a> - A book by Michael Hartl covering Git from basics</li>
+<li><a href="https://git-scm.com/book/en/v2">Pro Git</a> - Scott Chacon and Ben Straub's excellent book about Git</li>
+<li><a href="https://github.com/pluralsight/git-internals-pdf">Git Internals</a> - Scott Chacon's other excellent book about Git</li>
+<li><a href="https://www.nasa.gov/wp-content/uploads/2018/09/nasa_systems_engineering_handbook_0.pdf">Nasa handbook</a></li>
+</ul>
+<h2 class="atx" id="tutorials">Tutorials</h2>
+<ul>
+<li><a href="https://www.alexkras.com/19-git-tips-for-everyday-use">19 Git Tips For Everyday Use</a> - A list of useful Git one liners</li>
+<li><a href="https://www.atlassian.com/git/tutorials">Atlassian's Git tutorial</a> Get Git right with tutorials from beginner to advanced.</li>
+<li><a href="https://coddy.tech/git-commands">Coddy Git commands</a> - A free reference for everyday Git commands grouped by task, with syntax, common flags and examples for each</li>
+<li><a href="https://medium.com/@porteneuve/getting-solid-at-git-rebase-vs-merge-4fa1a48c53aa">Getting solid at Git rebase vs. merge</a></li>
+<li><a href="https://allisonhorst.com/git-github">Git and GitHub Cartoons</a> – Cartoons by Allison Horst that showcase how to use Git.</li>
+<li><a href="https://zeroturnaround.com/rebellabs/git-commands-and-best-practices-cheat-sheet">Git Commands and Best Practices Cheat Sheet</a> - A Git cheat sheet in a blog post with more explanations</li>
+<li><a href="https://codewords.recurse.com/issues/two/git-from-the-inside-out">Git from the inside out</a> - A tutorial that dives into Git's internals</li>
+<li><a href="https://github.com/asmeurer/git-workflow">git-workflow</a> - <a href="https://github.com/asmeurer">Aaron Meurer</a>'s howto on using Git to contribute to open source repositories</li>
+<li><a href="https://hugogiraudel.com/2015/08/13/github-as-a-workflow/">GitHub as a workflow</a> - An interesting take on using GitHub as a workflow, particularly with empty PRs</li>
+<li><a href="https://github.com/Gazler/githug">Githug</a> - A game to learn more common Git workflows</li>
+<li><a href="https://learngitbranching.js.org/">Learn Git branching</a> An interactive web based branching/merging/rebasing tutorial</li>
+<li><a href="https://github.com/pcottle/learnGitBranching">learnGitBranching</a> - An interactive git visualization to challenge and educate!</li>
+<li><a href="https://webterm.app/en/git">WebTerm Git tutorials</a> - Hands-on scenarios for fixing common Git mistakes (undoing a commit, committing to the wrong branch, recovering lost commits with reflog, resolving merge conflicts) in a simulated terminal in the browser, with no install or signup</li>
+</ul>
+<h2 class="atx" id="scripts-and-tools">Scripts and Tools</h2>
+<ul>
+<li><a href="https://firstaidgit.io/">firstaidgit.io</a> A searchable selection of the most frequently asked Git questions</li>
+<li><a href="https://github.com/unixorn/git-extra-commands">git-extra-commands</a> - a collection of useful extra Git scripts</li>
+<li><a href="https://github.com/tj/git-extras">git-extras</a> - GIT utilities -- repo summary, repl, changelog population, author commit percentages and more</li>
+<li><a href="https://github.com/qw3rtman/git-fire">git-fire</a> - git-fire is a Git plugin that helps in the event of an emergency by adding all current files, committing, and pushing to a new branch (to prevent merge conflicts).</li>
+<li><a href="https://github.com/git-tips/tips">git-tips</a> - Small Git tips</li>
+<li><a href="https://github.com/Originate/git-town">git-town</a> - Generic, high-level Git workflow support! <a href="https://www.git-town.com">https://www.git-town.com</a></li>
+</ul>
+<h2 class="atx" id="gui-clients">GUI Clients</h2>
+<ul>
+<li><a href="https://www.gitkraken.com/">GitKraken</a> - The downright luxurious Git client, for Windows, Mac &amp; Linux</li>
+<li><a href="https://git-cola.github.io/">git-cola</a> - another Git client for Windows and OS X</li>
+<li><a href="https://github.com/git-up/GitUp">GitUp</a> - A newish GUI that has some very opinionated ways of dealing with Git's complications</li>
+<li><a href="https://rowanj.github.io/gitx/">gitx-dev</a> - another graphical Git client for OS X</li>
+<li><a href="https://www.sourcetreeapp.com/">Sourcetree</a> - Simplicity meets power in a beautiful and free Git GUI. For Windows and Mac.</li>
+<li><a href="https://www.git-tower.com/">Tower</a> - graphical Git client for OS X (paid)</li>
+<li><a href="https://jonas.github.io/tig/">tig</a> - terminal text-mode interface for Git</li>
+<li><a href="https://magit.vc/">Magit</a> - Interface to Git implemented as an Emacs package.</li>
+<li><a href="https://github.com/gitextensions/gitextensions">GitExtensions</a> - a shell extension, a Visual Studio 2010-2015 plugin and a standalone Git repository tool.</li>
+<li><a href="https://git-fork.com/">Fork</a> - a fast and friendly Git client for Mac (beta)</li>
+<li><a href="https://gmaster.io/">gmaster</a> - a Git client for Windows that has 3-way merge, analyze refactors, semantic diff and merge (beta)</li>
+<li><a href="https://git-scm.com/docs/gitk">gitk</a> - a Git client for linux to allow simple view of repo state.</li>
+<li><a href="https://www.sublimemerge.com/">SublimeMerge</a> - Blazing fast, extensible client that provides 3-way merges, powerful search and syntax highlighting, in active development.</li>
+</ul>
+</article>
+</body>
+</html>
